@@ -1,0 +1,2292 @@
+<!doctype html>
+<html lang="ms">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zulaiha.AJ — Panduan Penyediaan Minit Mesyuarat Sektor Awam Berintegriti Tinggi Berbantukan AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400..800;1,400..800&amp;family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (White & Slate Grey) */
+      --background: #ffffff;
+      --surface-container-low: #f1f5f9;
+      --surface-container: #e2e8f0;
+      --surface-container-high: #cbd5e1;
+
+      /* Ink (Navy & Slate) */
+      --on-surface: #0f172a;
+      --on-surface-variant: #475569;
+
+      /* Rules */
+      --outline: #162e51;
+      --outline-variant: #cbd5e1;
+
+      /* Accents (Navy Blue, Emerald Green, Link Blue) */
+      --primary: #162e51;
+      --on-primary: #ffffff;
+      --primary-container: #dbeafe;
+      --on-primary-container: #162e51;
+      --secondary: #047857;
+      --on-secondary: #ffffff;
+      --secondary-container: #d1fae5;
+      --on-secondary-container: #065f46;
+      --tertiary: #1a569e;
+      --error: #b91c1c;
+      --error-container: #fee2e2;
+      --on-error: #ffffff;
+
+      /* Semantic */
+      --positive: #047857;
+      --warning: #b45309;
+      --warning-container: #fef3c7;
+      --on-warning-container: #78350f;
+      --focus: #162e51;
+
+      /* Data series */
+      --data-1: #162e51;
+      --data-2: #047857;
+      --data-3: #1a569e;
+      --data-4: #475569;
+      --data-context: #cbd5e1;
+
+      /* Fonts */
+      --font-headline: 'Public Sans', sans-serif;
+      --font-body: 'Public Sans', sans-serif;
+      --font-label: 'Public Sans', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+
+      /* Shape (Handbook square precision) */
+      --rounded: 0px;
+      --rounded-lg: 0px;
+      --rounded-full: 0px;
+
+      /* Handbook style effects */
+      --top-index-rule: 6px solid var(--primary);
+      --inset-rule: 5px solid var(--tertiary);
+      --inset-rule-emerald: 5px solid var(--secondary);
+      --inset-rule-warning: 5px solid var(--warning);
+      --inset-rule-error: 5px solid var(--error);
+      --button-ground: 0 2px 0 #091526;
+      --button-ground-secondary: 0 2px 0 #64748b;
+      --button-ground-emerald: 0 2px 0 #064e3b;
+      --focus-yellow: #ffdd00;
+      --focus-ring: 3px solid var(--focus-yellow);
+      --focus-bar: inset 0 0 0 2px var(--on-surface);
+      --focus-underline: 0 -2px var(--focus-yellow), 0 4px var(--on-surface);
+
+      /* Type scale (Narrative Handbook) */
+      --display-size: clamp(2rem, 1.35rem + 2.3vw, 3.125rem);
+      --headline-size: clamp(1.5rem, 1.15rem + 1.2vw, 2.125rem);
+      --subhead-size: clamp(1.125rem, 1.02rem + 0.45vw, 1.375rem);
+      --body-size: clamp(1rem, 0.96rem + 0.18vw, 1.125rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+    body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    /* Shell layout - embed friendly for Google Sites */
+    .portal-shell {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: var(--space-md) var(--space-lg) var(--space-2xl);
+    }
+
+    /* Top Index Rule & Masthead */
+    .index-header {
+      border-top: var(--top-index-rule);
+      border-bottom: 1px solid var(--on-surface);
+      padding: var(--space-sm) 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+    }
+    .index-meta-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .status-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      padding: var(--space-xs) var(--space-sm);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .status-tag--emerald {
+      background: var(--secondary-container);
+      color: var(--on-secondary-container);
+    }
+    .status-tag--warning {
+      background: var(--warning-container);
+      color: var(--on-warning-container);
+    }
+    .status-tag--error {
+      background: var(--error-container);
+      color: var(--error);
+    }
+
+    .hero-block {
+      padding: var(--space-xl) 0 var(--space-lg);
+      border-bottom: 2px solid var(--primary);
+      margin-bottom: var(--space-xl);
+    }
+    .hero-block h1 {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.015em;
+      color: var(--primary);
+      margin: 0 0 var(--space-md);
+      max-width: 24ch;
+    }
+    .hero-lede {
+      font-size: var(--subhead-size);
+      color: var(--on-surface);
+      max-width: 68ch;
+      margin: 0 0 var(--space-lg);
+      line-height: 1.45;
+    }
+    .hero-kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .inset {
+      border-left: var(--inset-rule);
+      background: var(--surface-container-low);
+      padding: var(--space-md) var(--space-lg);
+    }
+    .inset--emerald {
+      border-left: var(--inset-rule-emerald);
+    }
+    .inset--warning {
+      border-left: var(--inset-rule-warning);
+    }
+    .inset--error {
+      border-left: var(--inset-rule-error);
+    }
+    .kpi-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-xs);
+    }
+    .kpi-value {
+      font-size: var(--headline-size);
+      font-weight: 800;
+      line-height: 1.1;
+      color: var(--primary);
+      font-variant-numeric: tabular-nums;
+      margin-bottom: var(--space-xs);
+    }
+    .kpi-desc {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    /* Two-column Handbook Grid: Sticky Sidebar + Main Narrative */
+    .page-grid {
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Sidebar Navigation */
+    .sidebar-nav {
+      position: sticky;
+      top: var(--space-md);
+      background: var(--surface-container-low);
+      border-top: 4px solid var(--primary);
+      padding: var(--space-md);
+    }
+    .sidebar-title {
+      font-size: var(--label-size);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+      margin: 0 0 var(--space-sm);
+      padding-bottom: var(--space-sm);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .nav-link {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      padding: var(--space-sm);
+      min-height: 44px;
+      text-decoration: none;
+      color: var(--on-surface);
+      font-size: 0.875rem;
+      font-weight: 600;
+      line-height: 1.3;
+      border-left: 3px solid transparent;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .nav-link:hover {
+      background: var(--surface-container);
+      border-left-color: var(--tertiary);
+    }
+    .nav-link.is-active {
+      background: var(--background);
+      border-left-color: var(--primary);
+      color: var(--primary);
+      font-weight: 700;
+    }
+    .nav-link:focus-visible {
+      outline: none;
+      background: var(--focus-yellow);
+      color: var(--on-surface);
+      box-shadow: var(--focus-underline);
+    }
+    .nav-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 22px;
+      height: 22px;
+      background: var(--primary);
+      color: var(--on-primary);
+      font-size: 0.75rem;
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .nav-link.is-active .nav-num {
+      background: var(--secondary);
+    }
+
+    .sidebar-progress-box {
+      margin-top: var(--space-md);
+      padding-top: var(--space-md);
+      border-top: 1px solid var(--outline-variant);
+    }
+    .progress-bar-track {
+      width: 100%;
+      height: 10px;
+      background: var(--surface-container);
+      margin: var(--space-xs) 0;
+      overflow: hidden;
+    }
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--secondary);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    /* Mobile / Narrow Embed Quick-Jump Strip */
+    .mobile-jump-strip {
+      display: none;
+      background: var(--surface-container-low);
+      border-top: 3px solid var(--primary);
+      border-bottom: 1px solid var(--outline-variant);
+      padding: var(--space-sm);
+      margin-bottom: var(--space-lg);
+      gap: var(--space-xs);
+      flex-wrap: wrap;
+    }
+    .mobile-jump-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      color: var(--primary);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .mobile-jump-link:focus-visible {
+      outline: none;
+      background: var(--focus-yellow);
+      color: var(--on-surface);
+      box-shadow: var(--focus-underline);
+    }
+
+    /* Module Sections */
+    .main-column {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2xl);
+    }
+    .module-section {
+      padding-top: var(--space-md);
+      border-top: 2px solid var(--outline-variant);
+      scroll-margin-top: var(--space-md);
+    }
+    .module-section:first-child {
+      border-top: none;
+      padding-top: 0;
+    }
+    .module-header {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-md);
+      margin-bottom: var(--space-md);
+    }
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      height: 34px;
+      padding: 0 var(--space-sm);
+      background: var(--primary);
+      color: var(--on-primary);
+      font-weight: 800;
+      font-size: 0.9375rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .step-badge--emerald {
+      background: var(--secondary);
+      color: var(--on-secondary);
+    }
+    .module-kicker {
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--tertiary);
+      margin: 0 0 var(--space-xs);
+    }
+    .module-title {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .prose-lead {
+      max-width: 68ch;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-lg);
+    }
+    .sub-heading {
+      font-size: var(--subhead-size);
+      font-weight: 800;
+      color: var(--primary);
+      margin: var(--space-lg) 0 var(--space-sm);
+      line-height: 1.25;
+    }
+
+    /* Buttons (Handbook grounded slab) */
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      font-family: var(--font-label);
+      font-size: 0.9375rem;
+      font-weight: 700;
+      line-height: 1.2;
+      background: var(--primary);
+      color: var(--on-primary);
+      border: 0;
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      box-shadow: var(--button-ground);
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+    .button:hover { background: var(--tertiary); }
+    .button:active { transform: translateY(2px); box-shadow: none; }
+    .button--secondary {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      box-shadow: var(--button-ground-secondary);
+      border: 1px solid var(--outline-variant);
+    }
+    .button--secondary:hover { background: var(--surface-container); }
+    .button--emerald {
+      background: var(--secondary);
+      color: var(--on-secondary);
+      box-shadow: var(--button-ground-emerald);
+    }
+    .button--emerald:hover { background: var(--on-secondary-container); }
+    .button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: var(--focus-ring);
+      outline-offset: 0;
+      box-shadow: var(--focus-bar);
+    }
+
+    /* Section 0: 3-Layer Integrity Hierarchy Interactive Diagram */
+    .hierarchy-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: var(--space-lg);
+      align-items: stretch;
+    }
+    .layer-stack {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .layer-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--surface-container-low);
+      border: 2px solid var(--outline-variant);
+      border-left: 6px solid var(--primary);
+      padding: var(--space-md);
+      cursor: pointer;
+      min-height: 44px;
+      font-family: inherit;
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .layer-btn:hover {
+      background: var(--surface-container);
+    }
+    .layer-btn.is-selected {
+      background: var(--primary-container);
+      border-color: var(--primary);
+      border-left-color: var(--secondary);
+    }
+    .layer-btn:focus-visible {
+      outline: var(--focus-ring);
+      box-shadow: var(--focus-bar);
+    }
+    .layer-btn-rank {
+      font-size: var(--label-size);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--tertiary);
+      display: block;
+      margin-bottom: var(--space-xs);
+    }
+    .layer-btn.is-selected .layer-btn-rank {
+      color: var(--secondary);
+    }
+    .layer-btn-title {
+      font-size: 1.0625rem;
+      font-weight: 800;
+      color: var(--primary);
+      display: block;
+      margin-bottom: var(--space-xs);
+    }
+    .layer-btn-sub {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      display: block;
+    }
+    .layer-detail-panel {
+      background: var(--surface-container-low);
+      border-top: 5px solid var(--secondary);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .detail-list {
+      margin: 0;
+      padding-left: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    /* Module 1: 4 Audio Methods + Calculator + Table */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+    .method-card {
+      background: var(--surface-container-low);
+      border-top: 4px solid var(--primary);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .method-card--recommended {
+      border-top-color: var(--secondary);
+      background: var(--background);
+      border-right: 1px solid var(--outline-variant);
+      border-bottom: 1px solid var(--outline-variant);
+      border-left: 1px solid var(--outline-variant);
+    }
+    .method-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+    }
+    .method-title {
+      font-size: 1.0625rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin: 0;
+      line-height: 1.25;
+    }
+    .method-steps {
+      margin: 0;
+      padding-left: var(--space-md);
+      font-size: 0.9375rem;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .code-snippet-box {
+      background: var(--primary);
+      color: var(--on-primary);
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      padding: var(--space-sm) var(--space-md);
+      overflow-x: auto;
+      line-height: 1.45;
+      margin-top: var(--space-xs);
+    }
+
+    /* Audio Calculator Widget */
+    .calc-panel {
+      background: var(--surface-container-low);
+      border-left: 5px solid var(--primary);
+      padding: var(--space-lg);
+      margin-bottom: var(--space-lg);
+    }
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+      align-items: end;
+      margin-bottom: var(--space-md);
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+    .field-hint {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+    }
+    .field-input,
+    .field-select,
+    .field-textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      background: var(--background);
+      color: var(--on-surface);
+      border: 2px solid var(--outline);
+      border-radius: var(--rounded);
+    }
+    .field-select {
+      padding-right: var(--space-xl);
+    }
+    .field-textarea {
+      min-height: 92px;
+      resize: vertical;
+    }
+    .duration-pair {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 96px;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .range-slider {
+      width: 100%;
+      min-height: 44px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+    .calc-result-bar {
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      padding: var(--space-md);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+      gap: var(--space-md);
+      align-items: center;
+    }
+    .limit-meter-track {
+      width: 100%;
+      height: 14px;
+      background: var(--surface-container);
+      position: relative;
+      margin-top: var(--space-xs);
+    }
+    .limit-meter-fill {
+      height: 100%;
+      background: var(--secondary);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .limit-meter-fill.is-over {
+      background: var(--error);
+    }
+
+    /* Tables (Handbook rules: no vertical lines, grey hairlines, tabular nums) */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin-bottom: var(--space-lg);
+    }
+    table.handbook-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+      text-align: left;
+    }
+    table.handbook-table thead th {
+      font-weight: 800;
+      color: var(--primary);
+      border-bottom: 2px solid var(--on-surface);
+      padding: var(--space-sm) var(--space-md) var(--space-sm) 0;
+      vertical-align: bottom;
+    }
+    table.handbook-table tbody td {
+      border-bottom: 1px solid var(--outline-variant);
+      padding: var(--space-sm) var(--space-md) var(--space-sm) 0;
+      vertical-align: top;
+    }
+    table.handbook-table .num-col {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    table.handbook-table tr.row-highlight {
+      background: var(--secondary-container);
+    }
+    table.handbook-table tr.row-highlight td {
+      font-weight: 700;
+      color: var(--on-secondary-container);
+      padding-left: var(--space-sm);
+    }
+
+    /* Module 2: Smart Prompt Bank */
+    .personalizer-box {
+      background: var(--surface-container-low);
+      border-top: 3px solid var(--tertiary);
+      padding: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+    .personalizer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-md);
+      align-items: end;
+    }
+    .prompt-stack {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+    .prompt-card {
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      border-left: 6px solid var(--primary);
+      padding: var(--space-lg);
+    }
+    .prompt-card-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-md);
+      margin-bottom: var(--space-sm);
+    }
+    .prompt-title {
+      font-size: 1.1875rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin: var(--space-xs) 0 0;
+    }
+    .prompt-purpose {
+      font-size: 0.9375rem;
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-md);
+    }
+    .prompt-pre {
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      padding: var(--space-md);
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      line-height: 1.55;
+      color: var(--on-surface);
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 300px;
+      overflow-y: auto;
+      margin: 0;
+    }
+    .copy-feedback {
+      font-size: 0.8125rem;
+      font-weight: 700;
+      color: var(--secondary);
+      margin-left: var(--space-sm);
+      display: none;
+    }
+    .copy-feedback.is-visible {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    /* Module 3: Audit Without Mercy (4 Gates + Action Clause Matrix) */
+    .gate-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      margin-bottom: var(--space-md);
+    }
+    .gate-btn {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container-low);
+      border: 2px solid var(--outline-variant);
+      font-family: var(--font-label);
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--on-surface);
+      cursor: pointer;
+    }
+    .gate-btn:hover { background: var(--surface-container); }
+    .gate-btn.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .gate-btn:focus-visible {
+      outline: var(--focus-ring);
+      box-shadow: var(--focus-bar);
+    }
+    .gate-panel {
+      background: var(--surface-container-low);
+      border-left: 5px solid var(--primary);
+      padding: var(--space-lg);
+      margin-bottom: var(--space-xl);
+    }
+    .gate-two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+    .gate-box {
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      padding: var(--space-md);
+    }
+
+    /* Action Clause Matrix (Before vs After) */
+    .scenario-filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      margin-bottom: var(--space-md);
+    }
+    .matrix-card {
+      border: 1px solid var(--outline-variant);
+      background: var(--background);
+      margin-bottom: var(--space-md);
+    }
+    .matrix-card-head {
+      background: var(--surface-container-low);
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .matrix-compare {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+    }
+    .matrix-col {
+      padding: var(--space-md);
+    }
+    .matrix-col--before {
+      border-left: 5px solid var(--error);
+      background: var(--background);
+    }
+    .matrix-col--after {
+      border-left: 5px solid var(--secondary);
+      background: var(--surface-container-low);
+    }
+    .matrix-badge {
+      display: inline-block;
+      font-size: var(--label-size);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: var(--space-xs);
+    }
+    .matrix-badge--before { color: var(--error); }
+    .matrix-badge--after { color: var(--secondary); }
+    .matrix-quote {
+      font-size: 0.9375rem;
+      margin: 0 0 var(--space-sm);
+      color: var(--on-surface);
+    }
+    .matrix-diagnosis {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    /* 4 Mandatory Elements Strip */
+    .formula-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+      gap: var(--space-sm);
+      margin: var(--space-md) 0 var(--space-lg);
+    }
+    .formula-cell {
+      background: var(--primary);
+      color: var(--on-primary);
+      padding: var(--space-md);
+    }
+    .formula-cell-num {
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--primary-container);
+    }
+    .formula-cell-title {
+      font-size: 1.0625rem;
+      font-weight: 800;
+      margin: var(--space-xs) 0;
+    }
+    .formula-cell-desc {
+      font-size: 0.8125rem;
+      color: var(--primary-container);
+      margin: 0;
+    }
+
+    /* Module 4: Interactive Self-Audit Checklist */
+    .checklist-dashboard {
+      background: var(--surface-container-low);
+      border-top: 5px solid var(--secondary);
+      padding: var(--space-lg);
+      margin-bottom: var(--space-lg);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+      align-items: center;
+    }
+    .checklist-group {
+      margin-bottom: var(--space-lg);
+    }
+    .checklist-group-title {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--primary);
+      padding-bottom: var(--space-xs);
+      border-bottom: 2px solid var(--primary);
+      margin: 0 0 var(--space-sm);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-md);
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+      min-height: 44px;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .check-item:hover {
+      background: var(--surface-container-low);
+    }
+    .check-item.is-checked {
+      background: var(--secondary-container);
+    }
+    .check-box {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      margin-top: 2px;
+      accent-color: var(--secondary);
+      cursor: pointer;
+    }
+    .check-text-title {
+      font-weight: 700;
+      color: var(--on-surface);
+      display: block;
+      font-size: 0.9375rem;
+    }
+    .check-text-hint {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      display: block;
+      margin-top: 2px;
+    }
+    .checklist-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+      align-items: center;
+      margin-top: var(--space-md);
+    }
+    .inline-status-msg {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--secondary);
+    }
+
+    /* Footer Attribution */
+    .portal-footer {
+      margin-top: var(--space-2xl);
+      padding-top: var(--space-lg);
+      border-top: 3px solid var(--primary);
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+
+    /* Responsive rules */
+    @media (max-width: 920px) {
+      .page-grid {
+        grid-template-columns: 1fr;
+      }
+      .sidebar-nav {
+        display: none;
+      }
+      .mobile-jump-strip {
+        display: flex;
+      }
+      .hierarchy-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 640px) {
+      .portal-shell {
+        padding: var(--space-sm) var(--space-md) var(--space-xl);
+      }
+      .hero-block {
+        padding: var(--space-md) 0;
+      }
+      .prompt-card {
+        padding: var(--space-md);
+      }
+      .duration-pair {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+ </head>
+ <body>
+  <div style="background:#0f172a;color:#fff;font-family:var(--font-body);font-size:0.875rem;">
+   <div style="max-width:1240px;margin:0 auto;padding:10px var(--space-lg);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+    <a href="../" style="color:#fff;text-decoration:none;font-weight:700;display:inline-flex;align-items:center;gap:6px;min-height:32px;">&larr; Zulaiha<span style="color:#34d399;">.AJ</span></a>
+    <span style="color:#94a3b8;font-size:0.75rem;">Perkongsian peribadi &mdash; bukan dokumen rasmi jabatan</span>
+   </div>
+  </div>
+  <div class="portal-shell">
+   <!-- Top Index Header -->
+   <header class="index-header" aria-label="Pengepakan Portal Pembelajaran">
+    <div class="index-meta-group">
+     <span>PANDUAN PEMBELAJARAN KENDIRI SEKTOR AWAM</span> <span class="status-tag">PKPA BIL. 2/1991</span> <span class="status-tag status-tag--emerald">GEMINI NOTEBOOK AI</span>
+    </div>
+    <div class="index-meta-group">
+     <span>SESUAI UNTUK KEMENTERIAN • JABATAN • PBT • AGENSI</span>
+    </div>
+   </header>
+   <!-- Hero Title Block -->
+   <section class="hero-block" aria-labelledby="main-title">
+    <h1 id="main-title">Penyediaan Minit Mesyuarat Sektor Awam Berintegriti Tinggi Berbantukan AI</h1>
+    <p class="hero-lede">Portal rujukan langkah demi langkah untuk urus setia mesyuarat pengurusan, teknikal, dan jawatankuasa kerajaan. Pelajari cara mengendalikan fail audio melebihi 200MB, memverifikasi fakta antara slaid dan transkrip lisan, serta melaksanakan audit tegas ke atas setiap klausa tindakan sebelum minit disahkan Pengerusi.</p>
+    <div class="hero-kpi-strip">
+     <div class="inset">
+      <div class="kpi-label">Hierarki Sumber</div>
+      <div class="kpi-value">3 Lapisan</div>
+      <p class="kpi-desc">Transkrip lisan, slaid rasmi, dan dokumen prosedural.</p>
+     </div>
+     <div class="inset inset--emerald">
+      <div class="kpi-label">Sasaran Saiz Audio 3 Jam</div>
+      <div class="kpi-value">~84 MB</div>
+      <p class="kpi-desc">Format 64kbps Mono — jimat 95% ruang di bawah had 200MB.</p>
+     </div>
+     <div class="inset">
+      <div class="kpi-label">Bank Prompt Pintar</div>
+      <div class="kpi-value">4 Templat</div>
+      <p class="kpi-desc">Salin satu klik dengan verifikasi silang &amp; format .docx.</p>
+     </div>
+     <div class="inset inset--emerald">
+      <div class="kpi-label">Metodologi Audit</div>
+      <div class="kpi-value">4 Pintu</div>
+      <p class="kpi-desc">Mengharamkan ayat tergantung dan memastikan kebertanggungjawaban.</p>
+     </div>
+    </div>
+   </section>
+   <!-- Mobile / Narrow Embed Quick Navigation Strip -->
+   <nav class="mobile-jump-strip" aria-label="Navigasi Pantas Modul">
+    <a class="mobile-jump-link" href="#pengenalan">0. Hierarki Rekod</a> <a class="mobile-jump-link" href="#modul-1">1. Audio &gt;200MB</a> <a class="mobile-jump-link" href="#modul-2">2. Bank Prompt</a> <a class="mobile-jump-link" href="#modul-3">3. Audit 4 Pintu</a> <a class="mobile-jump-link" href="#modul-4">4. Senarai Semak</a>
+   </nav>
+   <!-- Main Two-Column Handbook Layout -->
+   <div class="page-grid">
+    <!-- Sticky Left Navigation Sidebar -->
+    <aside class="sidebar-nav" aria-label="Kandungan Pembelajaran">
+     <div class="sidebar-title">Peta Pembelajaran Kendiri</div>
+     <ul class="nav-list">
+      <li><a class="nav-link is-active" href="#pengenalan" data-nav="pengenalan"> <span class="nav-num">0</span> <span>Hierarki Integriti Rekod Kerajaan</span> </a></li>
+      <li><a class="nav-link" href="#modul-1" data-nav="modul-1"> <span class="nav-num">1</span> <span>Pengendalian Audio Melebihi Had 200MB</span> </a></li>
+      <li><a class="nav-link" href="#modul-2" data-nav="modul-2"> <span class="nav-num">2</span> <span>Bank Prompt Pintar (Salin Satu Klik)</span> </a></li>
+      <li><a class="nav-link" href="#modul-3" data-nav="modul-3"> <span class="nav-num">3</span> <span>Metodologi “Audit Without Mercy”</span> </a></li>
+      <li><a class="nav-link" href="#modul-4" data-nav="modul-4"> <span class="nav-num">4</span> <span>Senarai Semak Kendiri Interaktif</span> </a></li>
+     </ul>
+     <div class="sidebar-progress-box">
+      <div class="kpi-label">Kesiapsiagaan Audit (Modul 4)</div>
+      <div style="display:flex; justify-content:space-between; align-items:baseline;">
+       <strong id="sidebar-score-text" style="font-size:1.125rem; color:var(--primary);">0 / 16 Item</strong> <span id="sidebar-pct-text" style="font-size:0.875rem; font-weight:700; color:var(--secondary);">0%</span>
+      </div>
+      <div class="progress-bar-track" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" id="sidebar-progressbar">
+       <div class="progress-bar-fill" id="sidebar-progress-fill"></div>
+      </div>
+      <p class="field-hint" style="margin:0;">Kemajuan disimpan secara automatik dalam pelayar ini.</p>
+     </div>
+    </aside>
+    <!-- Main Scrolling Learning Content -->
+    <main class="main-column">
+     <!-- SECTION 0: PENGENALAN & HIERARKI INTEGRITI REKOD -->
+     <section class="module-section" id="pengenalan" aria-labelledby="heading-pengenalan">
+      <div class="module-header">
+       <span class="step-badge">0</span>
+       <div>
+        <p class="module-kicker">Asas Tadbir Urus Digital</p>
+        <h2 class="module-title" id="heading-pengenalan">Hierarki Integriti Rekod Kerajaan dalam Gemini Notebook</h2>
+       </div>
+      </div>
+      <p class="prose-lead">Kesilapan paling kerap berlaku apabila urus setia memuat naik slaid pembentangan semata-mata ke dalam AI, lalu meminta minit dijana. Slaid hanya memaparkan rancangan ideal; ia tidak merakam teguran Pengerusi, penolakan alasan, mahupun keputusan dasar pindaan tarikh akhir. Untuk menghasilkan minit bertaraf dokumen rasmi kerajaan, setiap sumber di dalam Gemini Notebook mesti mematuhi <strong>Hierarki Integriti 3 Lapisan</strong> apabila berlaku percanggahan fakta.</p>
+      <div class="hierarchy-grid">
+       <div class="layer-stack" role="tablist" aria-label="Pilih Lapisan Integriti">
+        <button type="button" class="layer-btn is-selected" id="layer-btn-1" onclick="selectLayer(1)"> <span class="layer-btn-rank">Lapisan 1 • Punca Kuasa Utama (Ground Truth)</span> <span class="layer-btn-title">Rakaman &amp; Transkrip Lisan (~3 Jam)</span> <span class="layer-btn-sub">Mutlak bagi arahan, ketegasan Pengerusi, teguran, dan komitmen lisan.</span> </button> <button type="button" class="layer-btn" id="layer-btn-2" onclick="selectLayer(2)"> <span class="layer-btn-rank">Lapisan 2 • Lapisan Verifikasi Data</span> <span class="layer-btn-title">Slaid Pembentangan Rasmi</span> <span class="layer-btn-sub">Mutlak bagi angka kuantitatif, formula KPI, peratusan, dan baki peruntukan.</span> </button> <button type="button" class="layer-btn" id="layer-btn-3" onclick="selectLayer(3)"> <span class="layer-btn-rank">Lapisan 3 • Lapisan Prosedural</span> <span class="layer-btn-title">Surat Panggilan, Agenda &amp; Maklum Balas Lalu</span> <span class="layer-btn-sub">Mutlak bagi hierarki kehadiran, rujukan perenggan, dan status tindakan terdahulu.</span> </button>
+       </div>
+       <div class="layer-detail-panel" id="layer-detail-panel" aria-live="polite">
+        <!-- Populated dynamically via JS with default layer 1 content -->
+       </div>
+      </div>
+     </section>
+     <!-- MODULE 1: PENGENDALIAN RAKAMAN AUDIO > 200MB -->
+     <section class="module-section" id="modul-1" aria-labelledby="heading-modul-1">
+      <div class="module-header">
+       <span class="step-badge">1</span>
+       <div>
+        <p class="module-kicker">Modul 1 • Penyediaan Bahan Sumber</p>
+        <h2 class="module-title" id="heading-modul-1">Pengendalian Rakaman Audio Melebihi Had Saiz Fail (200MB)</h2>
+       </div>
+      </div>
+      <p class="prose-lead">Mesyuarat pengurusan sektor awam lazimnya berlangsung selama 2 hingga 3.5 jam, menghasilkan fail video rakaman bersaiz <strong>1.2 GB hingga 2.5 GB</strong> yang ditolak oleh had muat naik 200MB per fail. Empat kaedah terbukti di bawah membolehkan rakaman diproses tanpa kehilangan satu patah perkataan pun.</p>
+      <!-- 4 Proven Methods Grid -->
+      <div class="card-grid">
+       <article class="method-card">
+        <div class="method-head">
+         <h3 class="method-title">Kaedah 1: Google Meet Automated Transcript</h3>
+         <span class="status-tag">Pantas</span>
+        </div>
+        <p class="field-hint" style="margin:0;">Menjana transkrip teks terus ke Google Docs (&lt;2MB) tanpa muat naik audio.</p>
+        <ol class="method-steps">
+         <li>Aktifkan ciri <strong>Transkrip (Transcripts)</strong> semasa memulakan sesi mesyuarat dalam talian.</li>
+         <li>Muat turun fail Google Docs yang dijana selepas mesyuarat tamat dan semak nama penutur utama.</li>
+         <li>Muat naik terus fail teks/PDF transkrip ke Gemini Notebook. <em>Nota: Sesuai untuk audio jelas; perlu semakan tambahan bagi dialek atau akronim teknikal.</em></li>
+        </ol>
+       </article>
+       <article class="method-card method-card--recommended">
+        <div class="method-head">
+         <h3 class="method-title">Kaedah 2: Penukaran Video ke Audio 64kbps Mono</h3>
+         <span class="status-tag status-tag--emerald">Disyorkan</span>
+        </div>
+        <p class="field-hint" style="margin:0;">Membuang trek video sepenuhnya dan memampatkan suara kepada MP3/M4A 64kbps Mono (~84MB untuk 3 jam).</p>
+        <ol class="method-steps">
+         <li>Gunakan aplikasi desktop luar talian seperti VLC, Audacity, atau FFmpeg (selamat untuk rekod dalaman jabatan).</li>
+         <li>Tetapkan kadar bit kepada <strong>64 kbps</strong>, saluran <strong>Mono (1 saluran)</strong>, kadar sampel <strong>22050 Hz</strong>.</li>
+         <li>Muat naik satu fail tunggal ke Gemini Notebook tanpa perlu memotong konteks perbincangan.</li>
+        </ol>
+        <div class="code-snippet-box" aria-label="Arahan FFmpeg">ffmpeg -i rakaman.mp4 -vn -ac 1 -b:a 64k -ar 22050 audio_64kbps_mono.mp3</div>
+        <button type="button" class="button button--secondary" style="margin-top:var(--space-xs);" onclick="copyStaticSnippet('ffmpeg -i rakaman.mp4 -vn -ac 1 -b:a 64k -ar 22050 audio_64kbps_mono.mp3', this)"> <i data-lucide="copy" style="width:16px;height:16px;" aria-hidden="true"></i> <span>Salin Arahan FFmpeg</span> </button>
+       </article>
+       <article class="method-card">
+        <div class="method-head">
+         <h3 class="method-title">Kaedah 3: Pemecahan Audio Berbilang Bahagian</h3>
+         <span class="status-tag">Kualiti Tinggi</span>
+        </div>
+        <p class="field-hint" style="margin:0;">Memecahkan rakaman panjang kepada segmen 60 minit (Jam 1, Jam 2, Jam 3) pada kadar 96–128kbps.</p>
+        <ol class="method-steps">
+         <li>Gunakan apabila bilik mesyuarat bergema atau terdapat ramai pembicara serentak yang memerlukan bitrate lebih tinggi.</li>
+         <li>Namakan fail secara berurutan: <code>01_Minit_Jam1.mp3</code>, <code>02_Minit_Jam2.mp3</code>, <code>03_Minit_Jam3.mp3</code>.</li>
+         <li>Muat naik ketiga-tiga sumber dan arahkan AI menggabungkan kronologi mengikut urutan fail.</li>
+        </ol>
+       </article>
+       <article class="method-card">
+        <div class="method-head">
+         <h3 class="method-title">Kaedah 4: Muat Naik YouTube Mod Unlisted</h3>
+         <span class="status-tag status-tag--warning">Terhad</span>
+        </div>
+        <p class="field-hint" style="margin:0;">Menggunakan penjana sari kata automatik YouTube sebelum menyalin teks ke dokumen.</p>
+        <ol class="method-steps">
+         <li>Muat naik rakaman sebagai <strong>Unlisted</strong> (atau Private), tunggu proses sari kata automatik selesai (15–30 minit).</li>
+         <li>Salin keseluruhan transkrip bersama cap masa (<em>timestamps</em>) ke Google Docs, kemudian padam video tersebut.</li>
+         <li><strong>Amaran Tadbir Urus:</strong> Dilarang sama sekali bagi mesyuarat berklasifikasi Terhad, Sulit, atau Rahsia di bawah Arahan Keselamatan.</li>
+        </ol>
+       </article>
+      </div>
+      <!-- Interactive File Size & Bitrate Estimator -->
+      <h3 class="sub-heading">Kalkulator Anggaran Saiz Fail &amp; Had 200MB</h3>
+      <div class="calc-panel" aria-label="Kalkulator Anggaran Saiz Fail Audio">
+       <div class="calc-grid">
+        <div class="field-group">
+         <label class="field-label" for="calc-duration-num">Tempoh Mesyuarat (Minit)</label>
+         <div class="duration-pair">
+          <input type="range" id="calc-duration-slider" class="range-slider" min="30" max="300" step="15" value="180" oninput="syncDurationFromSlider(this.value)" aria-label="Laras tempoh mesyuarat dalam minit"> <input type="number" id="calc-duration-num" class="field-input" min="15" max="480" value="180" oninput="syncDurationFromNumber(this.value)">
+         </div>
+         <span class="field-hint" id="calc-hours-hint">Bersamaan 3.0 jam (10,800 saat)</span>
+        </div>
+        <div class="field-group">
+         <label class="field-label" for="calc-bitrate-select">Format &amp; Bitrate Sasaran</label> <select id="calc-bitrate-select" class="field-select" onchange="updateAudioCalculation()"> <option value="1440">Video Rakaman 1080p MP4 (~1,440 kbps)</option> <option value="800">Video Rakaman 720p MP4 (~800 kbps)</option> <option value="192">Audio MP3 Stereo Berkualiti Tinggi (192 kbps)</option> <option value="128">Audio MP3/M4A Standard (128 kbps)</option> <option value="64" selected>Audio MP3/M4A Optimum Pertuturan (64 kbps Mono)</option> <option value="32">Audio Ultra-Kompak (32 kbps Mono)</option> </select> <span class="field-hint">Formula: (Bitrate kbps × Saat) ÷ 8,192 = Saiz MB</span>
+        </div>
+       </div>
+       <div class="calc-result-bar" aria-live="polite">
+        <div>
+         <div class="kpi-label">Anggaran Saiz Fail</div>
+         <div class="kpi-value" id="calc-output-mb" style="font-size:1.75rem;">84.4 MB</div>
+        </div>
+        <div>
+         <div class="kpi-label">Status Had 200MB</div>
+         <div id="calc-status-badge">
+          <span class="status-tag status-tag--emerald">LULUS MUAT NAIK TUNGGAL</span>
+         </div>
+         <p class="field-hint" id="calc-advice-text" style="margin:var(--space-xs) 0 0;">Fail muat naik terus tanpa pemecahan (42.2% daripada had 200MB).</p>
+        </div>
+        <div>
+         <div class="kpi-label">Penggunaan Kuota 200MB</div>
+         <div style="font-weight:800; font-variant-numeric:tabular-nums;" id="calc-pct-label">42.2%</div>
+         <div class="limit-meter-track">
+          <div class="limit-meter-fill" id="calc-meter-fill" style="width:42.2%;"></div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!-- Comparison Table -->
+      <h3 class="sub-heading">Jadual Perbandingan Saiz Fail &amp; Bitrate (Penanda Aras Mesyuarat 3 Jam / 180 Minit)</h3>
+      <div class="table-wrap">
+       <table class="handbook-table">
+        <thead>
+         <tr>
+          <th>Format &amp; Profil Fail</th>
+          <th>Saluran &amp; Kadar Sampel</th>
+          <th class="num-col">Bitrate</th>
+          <th class="num-col">Saiz Fail (3 Jam)</th>
+          <th>Status Muat Naik Gemini Notebook</th>
+         </tr>
+        </thead>
+        <tbody>
+         <tr>
+          <td>Video Rakaman Asal (MP4 1080p)</td>
+          <td>Video + Audio Stereo</td>
+          <td class="num-col">~1,440 kbps</td>
+          <td class="num-col">~1,944 MB</td>
+          <td><span class="status-tag status-tag--error">Ditolak (&gt;9x Had)</span></td>
+         </tr>
+         <tr>
+          <td>Audio Tidak Mampat (WAV PCM)</td>
+          <td>Stereo 44.1 kHz</td>
+          <td class="num-col">1,411 kbps</td>
+          <td class="num-col">~1,860 MB</td>
+          <td><span class="status-tag status-tag--error">Ditolak</span></td>
+         </tr>
+         <tr>
+          <td>MP3 Muzik / Penyiaran (Stereo)</td>
+          <td>Stereo 44.1 kHz</td>
+          <td class="num-col">192 kbps</td>
+          <td class="num-col">~253 MB</td>
+          <td><span class="status-tag status-tag--error">Melebihi Had 200MB</span></td>
+         </tr>
+         <tr>
+          <td>MP3 / M4A Standard</td>
+          <td>Stereo / Mono 44.1 kHz</td>
+          <td class="num-col">128 kbps</td>
+          <td class="num-col">~169 MB</td>
+          <td><span class="status-tag">Lulus (Hampir Had)</span></td>
+         </tr>
+         <tr class="row-highlight">
+          <td>MP3 / M4A Pertuturan Optimum (Disyorkan)</td>
+          <td>Mono 22.05 kHz</td>
+          <td class="num-col">64 kbps</td>
+          <td class="num-col">~84.4 MB</td>
+          <td><span class="status-tag status-tag--emerald">Optimum &amp; Jelas</span></td>
+         </tr>
+         <tr>
+          <td>MP3 / M4A Ultra-Kompak (Rakaman 6+ Jam)</td>
+          <td>Mono 16 kHz</td>
+          <td class="num-col">32 kbps</td>
+          <td class="num-col">~42.2 MB</td>
+          <td><span class="status-tag status-tag--emerald">Lulus (Suara Sahaja)</span></td>
+         </tr>
+        </tbody>
+       </table>
+      </div>
+     </section>
+     <!-- MODULE 2: BANK PROMPT PINTAR -->
+     <section class="module-section" id="modul-2" aria-labelledby="heading-modul-2">
+      <div class="module-header">
+       <span class="step-badge">2</span>
+       <div>
+        <p class="module-kicker">Modul 2 • Kejuruteraan Prompt Urus Setia</p>
+        <h2 class="module-title" id="heading-modul-2">Bank Prompt Pintar (One-Click Copy Prompts)</h2>
+       </div>
+      </div>
+      <p class="prose-lead">Jangan gunakan arahan umum seperti <em>“Sila buatkan minit mesyuarat”</em>. Arahan umum menyebabkan AI meringkaskan perbincangan secara cetek, mencampuradukkan cadangan dengan arahan mandatori, dan menelan angka salah daripada transkrip lisan. Gunakan keempat-empat prompt di bawah secara berurutan.</p>
+      <!-- Prompt Personalizer -->
+      <div class="personalizer-box">
+       <div class="kpi-label" style="color:var(--primary); margin-bottom:var(--space-sm);">Penyesuai Konteks Prompt Automatik (Pilihan)</div>
+       <div class="personalizer-grid">
+        <div class="field-group">
+         <label class="field-label" for="ctx-meeting">Nama Mesyuarat</label> <input type="text" id="ctx-meeting" class="field-input" placeholder="cth: Mesyuarat Pengurusan Bil. 2/2026" oninput="updatePromptPlaceholders()">
+        </div>
+        <div class="field-group">
+         <label class="field-label" for="ctx-agency">Kementerian / Jabatan / PBT / Agensi</label> <input type="text" id="ctx-agency" class="field-input" placeholder="cth: Jabatan Kesihatan Negeri / Majlis Perbandaran" oninput="updatePromptPlaceholders()">
+        </div>
+        <div class="field-group">
+         <label class="field-label" for="ctx-chair">Gelaran Pengerusi</label> <input type="text" id="ctx-chair" class="field-input" placeholder="cth: Pengarah / Yang Dipertua / Ketua Pengarah" oninput="updatePromptPlaceholders()">
+        </div>
+       </div>
+      </div>
+      <div class="prompt-stack" id="prompt-bank-container">
+       <!-- Prompt 1 -->
+       <article class="prompt-card">
+        <div class="prompt-card-header">
+         <div>
+          <span class="status-tag">Langkah 2A • Punca Kuasa Lisan</span>
+          <h3 class="prompt-title">Prompt 1: Ekstraksi Arahan &amp; Komitmen Lisan Pengerusi</h3>
+         </div>
+         <div>
+          <button type="button" class="button" onclick="copyPromptById('prompt-text-1', 'fb-1')"> <i data-lucide="clipboard-copy" style="width:16px;height:16px;" aria-hidden="true"></i> <span>Salin Prompt</span> </button> <span class="copy-feedback" id="fb-1" role="status"> <i data-lucide="check" style="width:16px;height:16px;" aria-hidden="true"></i> Berjaya Disalin </span>
+         </div>
+        </div>
+        <p class="prompt-purpose">Menyaring transkrip audio 3 jam untuk mengasingkan arahan mandatori, teguran tegas, pengecualian dasar, dan tarikh akhir yang disebut secara lisan oleh Pengerusi daripada perbualan biasa.</p>
+        <pre class="prompt-pre" id="prompt-text-1"></pre>
+       </article>
+       <!-- Prompt 2 -->
+       <article class="prompt-card" style="border-left-color:var(--secondary);">
+        <div class="prompt-card-header">
+         <div>
+          <span class="status-tag status-tag--emerald">Langkah 2B • Verifikasi Forensik</span>
+          <h3 class="prompt-title">Prompt 2: Pengesanan Ketidaktepatan Data (Cross-Check Slaid vs Transkrip)</h3>
+         </div>
+         <div>
+          <button type="button" class="button button--emerald" onclick="copyPromptById('prompt-text-2', 'fb-2')"> <i data-lucide="clipboard-copy" style="width:16px;height:16px;" aria-hidden="true"></i> <span>Salin Prompt</span> </button> <span class="copy-feedback" id="fb-2" role="status"> <i data-lucide="check" style="width:16px;height:16px;" aria-hidden="true"></i> Berjaya Disalin </span>
+         </div>
+        </div>
+        <p class="prompt-purpose">Mengesan percanggahan angka kuantitatif, peratusan KPI, penyebut (denominator), dan baki peruntukan kewangan antara ucapan lisan dalam rakaman dengan angka rasmi pada slaid dan jadual maklum balas.</p>
+        <pre class="prompt-pre" id="prompt-text-2"></pre>
+       </article>
+       <!-- Prompt 3 -->
+       <article class="prompt-card">
+        <div class="prompt-card-header">
+         <div>
+          <span class="status-tag">Langkah 2C • Penjanaan Draf Rasmi</span>
+          <h3 class="prompt-title">Prompt 3: Penjanaan Draf Minit Lengkap Mengikut Format PKPA Bil. 2/1991</h3>
+         </div>
+         <div>
+          <button type="button" class="button" onclick="copyPromptById('prompt-text-3', 'fb-3')"> <i data-lucide="clipboard-copy" style="width:16px;height:16px;" aria-hidden="true"></i> <span>Salin Prompt</span> </button> <span class="copy-feedback" id="fb-3" role="status"> <i data-lucide="check" style="width:16px;height:16px;" aria-hidden="true"></i> Berjaya Disalin </span>
+         </div>
+        </div>
+        <p class="prompt-purpose">Menjana keseluruhan struktur 6 bahagian PKPA Bil. 2/1991 dengan bahasa rasmi perkhidmatan awam, hierarki kehadiran, rujukan silang perenggan lalu, dan penandaan lajur Tindakan yang lengkap.</p>
+        <pre class="prompt-pre" id="prompt-text-3"></pre>
+       </article>
+       <!-- Prompt 4 -->
+       <article class="prompt-card" style="border-left-color:var(--tertiary);">
+        <div class="prompt-card-header">
+         <div>
+          <span class="status-tag">Langkah 2D • Format Dokumen</span>
+          <h3 class="prompt-title">Prompt 4: Penjanaan Dokumen Format Microsoft Word (.docx)</h3>
+         </div>
+         <div>
+          <button type="button" class="button button--secondary" onclick="copyPromptById('prompt-text-4', 'fb-4')"> <i data-lucide="clipboard-copy" style="width:16px;height:16px;" aria-hidden="true"></i> <span>Salin Prompt</span> </button> <span class="copy-feedback" id="fb-4" role="status"> <i data-lucide="check" style="width:16px;height:16px;" aria-hidden="true"></i> Berjaya Disalin </span>
+         </div>
+        </div>
+        <p class="prompt-purpose">Menstrukturkan output minit yang telah diaudit ke dalam format sedia eksport ke Microsoft Word (.docx) / Google Docs mengikut piawaian tipografi surat dan minit rasmi kerajaan (Arial 12pt, jarak baris 1.5, jadual kehadiran &amp; blok tandatangan).</p>
+        <pre class="prompt-pre" id="prompt-text-4"></pre>
+       </article>
+      </div>
+     </section>
+     <!-- MODULE 3: AUDIT WITHOUT MERCY -->
+     <section class="module-section" id="modul-3" aria-labelledby="heading-modul-3">
+      <div class="module-header">
+       <span class="step-badge step-badge--emerald">3</span>
+       <div>
+        <p class="module-kicker">Modul 3 • Kawalan Kualiti &amp; Integriti Tindakan</p>
+        <h2 class="module-title" id="heading-modul-3">Metodologi “Audit Without Mercy”: Audit 4 Pintu &amp; Klausa Tindakan</h2>
+       </div>
+      </div>
+      <p class="prose-lead">Minit mesyuarat yang dihasilkan oleh AI tidak boleh diserahkan terus tanpa tapisan manusia. Prinsip <strong>“Audit Without Mercy”</strong> menuntut urus setia mengharamkan ayat bersifat melepaskan batuk di tangga, memastikan teguran tegas Pengerusi tidak dicairkan menjadi ayat diplomatik yang hambar, dan menukar setiap ketetapan kepada klausa tindakan yang boleh diaudit.</p>
+      <!-- 4-Gate Interactive Inspector -->
+      <h3 class="sub-heading">Audit 4 Pintu (Klik Setiap Pintu untuk Kriteria Semakan)</h3>
+      <div class="gate-tabs" role="tablist" aria-label="Pilih Pintu Audit">
+       <button type="button" class="gate-btn is-active" id="gate-btn-1" onclick="selectGate(1)">Pintu 1: Klinikal &amp; Substantif</button> <button type="button" class="gate-btn" id="gate-btn-2" onclick="selectGate(2)">Pintu 2: Tadbir Urus &amp; Lisan</button> <button type="button" class="gate-btn" id="gate-btn-3" onclick="selectGate(3)">Pintu 3: Ketepatan Angka</button> <button type="button" class="gate-btn" id="gate-btn-4" onclick="selectGate(4)">Pintu 4: Klausa Tindakan</button>
+      </div>
+      <div class="gate-panel" id="gate-detail-panel" aria-live="polite">
+       <!-- Populated dynamically via JS -->
+      </div>
+      <!-- 4 Mandatory Elements Formula -->
+      <h3 class="sub-heading">Formula 4 Unsur Wajib Klausa Tindakan</h3>
+      <div class="formula-strip">
+       <div class="formula-cell">
+        <div class="formula-cell-num">Unsur 01</div>
+        <div class="formula-cell-title">SIAPA (Pelaksana)</div>
+        <p class="formula-cell-desc">Nyatakan jawatan atau nama PTJ/Bahagian/Unit secara khusus. Elakkan perkataan umum “semua pihak” jika hanya unit tertentu terlibat.</p>
+       </div>
+       <div class="formula-cell">
+        <div class="formula-cell-num">Unsur 02</div>
+        <div class="formula-cell-title">APA (Kata Kerja Aktif)</div>
+        <p class="formula-cell-desc">Gunakan kata kerja tindakan yang boleh diukur: laksanakan, bentangkan, daftarkan, selesaikan, atau hantar senarai.</p>
+       </div>
+       <div class="formula-cell">
+        <div class="formula-cell-num">Unsur 03</div>
+        <div class="formula-cell-title">UKURAN (Standard/Output)</div>
+        <p class="formula-cell-desc">Nyatakan bukti pematuhan seperti sasaran peratusan, kadar baki RM0, atau format laporan bulanan yang ditetapkan.</p>
+       </div>
+       <div class="formula-cell" style="background:var(--secondary);">
+        <div class="formula-cell-num" style="color:var(--secondary-container);">Unsur 04</div>
+        <div class="formula-cell-title">BILA (Tempoh Masa Tegas)</div>
+        <p class="formula-cell-desc" style="color:var(--secondary-container);">Tetapkan tarikh akhir mutlak (cth: selewat-lewatnya 15 Disember / dalam tempoh 30 hari / pada suku kedua).</p>
+       </div>
+      </div>
+      <!-- Action Clause Matrix (Before vs After Audit) -->
+      <h3 class="sub-heading">Matriks Perbandingan Klausa Tindakan: “Sebelum Audit” vs “Selepas Audit”</h3>
+      <p class="field-hint" style="margin:0 0 var(--space-md);">Pilih kategori senario di bawah untuk melihat bagaimana ayat pasif yang gagal diaudit diperkukuh menjadi arahan mandatori tanpa kompromi.</p>
+      <div class="scenario-filter-row" role="group" aria-label="Tapis Kategori Matriks">
+       <button type="button" class="gate-btn is-active" id="filter-all" onclick="filterMatrix('semua', this)">Semua Senario (5)</button> <button type="button" class="gate-btn" id="filter-tadbir" onclick="filterMatrix('tadbir', this)">Tadbir Urus &amp; Teguran</button> <button type="button" class="gate-btn" id="filter-kewangan" onclick="filterMatrix('kewangan', this)">Kewangan &amp; Perolehan</button> <button type="button" class="gate-btn" id="filter-operasi" onclick="filterMatrix('operasi', this)">Operasi &amp; Data</button>
+      </div>
+      <div id="matrix-list-container">
+       <!-- Populated dynamically via JS -->
+      </div>
+     </section>
+     <!-- MODULE 4: INTERACTIVE SELF-AUDIT CHECKLIST -->
+     <section class="module-section" id="modul-4" aria-labelledby="heading-modul-4">
+      <div class="module-header">
+       <span class="step-badge step-badge--emerald">4</span>
+       <div>
+        <p class="module-kicker">Modul 4 • Gerbang Pelepasan Akhir</p>
+        <h2 class="module-title" id="heading-modul-4">Senarai Semak Kendiri Interaktif Sebelum Serahan Minit</h2>
+       </div>
+      </div>
+      <p class="prose-lead">Lengkapkan kesemua 16 kriteria semakan di bawah sebelum draf minit dikemukakan kepada Ketua Jabatan atau Pengerusi untuk pengesahan. Kemajuan anda disimpan secara automatik dan boleh dimuat turun sebagai log semakan urus setia.</p>
+      <div class="checklist-dashboard" aria-live="polite">
+       <div>
+        <div class="kpi-label">Skor Pematuhan Audit</div>
+        <div class="kpi-value" id="cl-score-display">0 / 16</div>
+        <div id="cl-readiness-badge">
+         <span class="status-tag status-tag--error">BELUM SEDIA DISERAHKAN</span>
+        </div>
+       </div>
+       <div>
+        <div class="kpi-label">Peratusan Penyelesaian</div>
+        <div style="font-size:1.5rem; font-weight:800; color:var(--primary); font-variant-numeric:tabular-nums;" id="cl-pct-display">0%</div>
+        <div class="limit-meter-track">
+         <div class="limit-meter-fill" id="cl-meter-fill" style="width:0%;"></div>
+        </div>
+       </div>
+       <div>
+        <div class="kpi-label">Baki Kriteria Belum Disemak</div>
+        <div style="font-size:1.25rem; font-weight:800; color:var(--on-surface);" id="cl-remaining-display">16 kriteria lagi</div>
+        <p class="field-hint" style="margin:var(--space-xs) 0 0;">Sasaran kelulusan: 100% (16/16)</p>
+       </div>
+      </div>
+      <div id="checklist-items-container">
+       <!-- Populated dynamically via JS -->
+      </div>
+      <div class="field-group" style="margin-top:var(--space-lg);">
+       <label class="field-label" for="cl-officer-notes">Catatan Semakan Tambahan Urus Setia / Isu Berbangkit Untuk Perhatian Pengerusi</label> <textarea id="cl-officer-notes" class="field-textarea" placeholder="Rekodkan sebarang percanggahan data yang masih menunggu pengesahan bahagian atau isu teknikal fail audio..." oninput="saveChecklistNotes(this.value)"></textarea>
+      </div>
+      <div class="checklist-actions">
+       <button type="button" class="button button--emerald" onclick="exportAuditLog()"> <i data-lucide="download" style="width:16px;height:16px;" aria-hidden="true"></i> <span>Muat Turun Log Semakan (.txt)</span> </button> <button type="button" class="button button--secondary" id="btn-reset-checklist" onclick="handleResetChecklist(this)"> <i data-lucide="rotate-ccw" style="width:16px;height:16px;" aria-hidden="true"></i> <span>Set Semula Senarai Semak</span> </button> <span class="inline-status-msg" id="cl-action-msg" role="status"></span>
+      </div>
+     </section>
+     <!-- Footer Attribution -->
+     <footer class="portal-footer">
+      <div>
+       <strong>Panduan Penyediaan Minit Mesyuarat Sektor Awam Berintegriti Tinggi</strong>
+       <br>
+       Dirangka berpandukan struktur PKPA Bil. 2/1991, prinsip Verifikasi Silang Multi-Sumber AI, dan amalan pengauditan urus setia sektor awam Malaysia.
+      </div>
+      <div>
+       <strong>Nota Keselamatan Maklumat:</strong>
+       <br>
+       Patuhi Arahan Keselamatan Kerajaan Malaysia. Pastikan tahap klasifikasi dokumen dipatuhi sebelum memuat naik bahan ke sebarang platform digital.
+      </div>
+     </footer>
+    </main>
+   </div>
+  </div>
+  <script>
+    // --- DATA DEFINITIONS (Backtick literals to avoid escaping issues) ---
+    const layerData = {
+      1: {
+        badge: `Lapisan 1 • Punca Kuasa Mutlak (Ground Truth)`,
+        title: `Rakaman & Transkrip Lisan (~3 Jam)`,
+        authority: `Menentukan ketetapan dasar, nada ketegasan Pengerusi, teguran rasmi terhadap unit yang gagal bertindak, pengecualian yang diluluskan, dan tarikh akhir mandatori.`,
+        conflictRule: `Jika slaid bertulis atau maklum balas bertulis menyatakan sesuatu isu telah selesai tetapi Pengerusi secara lisan menolak jawapan tersebut dan mengarahkan tindakan semula, rekod lisan dalam Lapisan 1 menang secara mutlak.`,
+        example: `Dalam maklum balas bertulis, sebuah unit mendakwa program tidak dapat dijalankan kerana ketiadaan fasiliti khusus. Dalam rakaman lisan, Pengerusi menegaskan alasan tersebut tidak boleh diterima dan mengarahkan pelaksanaannya di ruang sedia ada atau ketua unit berkenaan dipanggil menghadap mesyuarat berikutnya.`
+      },
+      2: {
+        badge: `Lapisan 2 • Lapisan Verifikasi Data`,
+        title: `Slaid Pembentangan Rasmi & Penyata Kewangan`,
+        authority: `Menentukan ketepatan mutlak bagi angka kuantitatif, jumlah saringan/kes, penyebut (denominator), peratusan pencapaian KPI, dan baki peruntukan kewangan.`,
+        conflictRule: `Penutur dalam rakaman audio kerap membundarkan nombor (cth: "lebih kurang 153 ribu") atau tersilap sebut titik perpuluhan (transkrip ASR menulis "96%" sedangkan data sebenar "9.6%"). Sentiasa ganti angka lisan yang kabur dengan angka tepat dari slaid rasmi.`,
+        example: `Transkrip audio menyebut pencapaian baki aset "hampir RM600 ribu", manakala slaid penyata kewangan rasmi memaparkan jumlah keseluruhan RM889,043.15, perolehan RM116,284.14, baki terkumpul RM772,759.01, dan permohonan sedang diproses RM164,585.00. Angka slaid wajib digunakan dalam minit.`
+      },
+      3: {
+        badge: `Lapisan 3 • Lapisan Prosedural`,
+        title: `Surat Panggilan, Agenda & Maklum Balas Minit Lalu`,
+        authority: `Menentukan ejaan nama penuh dan gelaran jawatan rasmi, susunan kekananan senarai kehadiran, nombor rujukan surat, serta pemetaan nombor perenggan Perkara Berbangkit.`,
+        conflictRule: `Transkrip audio sering mengeja nama pegawai atau agensi secara fonetik dan tidak tepat (cth: nama pegawai atau daerah tersalah eja oleh pengecam suara). Surat panggilan dan rekod kehadiran rasmi mengatasi sebutan fonetik transkrip.`,
+        example: `Susunan kehadiran diasingkan mengikut hierarki bahagian (Pengurusan Tertinggi, Bahagian Ibu Pejabat, Pejabat Daerah, Hospital/Unit Teknikal, Agensi Bersekutu) dan setiap Perkara Berbangkit memetik nombor perenggan tepat minit terdahulu.`
+      }
+    };
+
+    const gateData = {
+      1: {
+        kicker: `Pintu 1 daripada 4`,
+        title: `Audit Klinikal & Substantif (Menyingkirkan Retorik Kosmetik)`,
+        summary: `Memastikan minit merakam isu akar umbi (root cause) dan jurang keberhasilan sebenar, bukan sekadar senarai aktiviti permukaan yang ditulis untuk mencantikkan laporan.`,
+        checks: [
+          `Bezakan antara aktiviti sukan/rekreasi terbuka dengan intervensi berstruktur yang mempunyai indikator ukuran jelas.`,
+          `Rekodkan jurang pengesanan dan keciciran (loss to follow-up) secara telus — contohnya apabila separuh kes positif saringan tiada rekod pendaftaran susulan.`,
+          `Pastikan kekangan sistem atau parameter pilihan yang menjejaskan kualiti data (seperti ujian kritikal yang dilangkau kerana dijadikan pilihan) dinyatakan sebagai isu substantif.`
+        ],
+        pitfall: `Menulis "Program kesihatan dan intervensi berjalan lancar di semua daerah" sedangkan laporan terperinci menunjukkan hanya 5 daripada 12 fasiliti menjalankan modul berstruktur.`
+      },
+      2: {
+        kicker: `Pintu 2 daripada 4`,
+        title: `Audit Tadbir Urus & Komitmen Lisan (Anti-Pencairan)`,
+        summary: `Menjamin suara, teguran, dan amaran tadbir urus Pengerusi dipindahkan secara tuntas ke dalam minit tanpa dicairkan menjadi ayat pasif yang menyorokkan kegagalan.`,
+        checks: [
+          `Senaraikan secara tepat nama PTJ, daerah, atau unit yang gagal menghantar maklum balas (cth: nyatakan 3 fasiliti yang tiada maklum balas, bukan sekadar menulis "sebahagian besar telah selesai").`,
+          `Kekalkan ketegasan Pengerusi apabila jawapan unit tidak menjawab persoalan atau memetik ketiadaan fasiliti sebagai alasan.`,
+          `Rekodkan arahan pemantauan khusus kepada Ketua Jabatan atau Pengarah untuk hadir memberi penjelasan sekiranya kelemahan berulang.`
+        ],
+        pitfall: `Menukarkan teguran keras Pengerusi tentang kegagalan menghantar laporan kepada ayat lunak: "Mesyuarat menggalakkan semua pihak meningkatkan kerjasama pelaporan."`
+      },
+      3: {
+        kicker: `Pintu 3 daripada 4`,
+        title: `Audit Ketepatan Angka & Penyata Kewangan`,
+        summary: `Menutup risiko kesilapan pengecaman suara (ASR) dan pembundaran lisan dengan menyemak semula setiap nombor berpandukan Slaid Pembentangan Rasmi.`,
+        checks: [
+          `Sahkan pembilang dan penyebut (cth: 153,649 saringan berbanding 142,637 individu unik setelah menolak rekod berulang).`,
+          `Bezakan antara sasaran mandat peringkat pusat (112.2%) dengan sasaran aspirasi peringkat negeri/agensi (100.8%).`,
+          `Semak pecahan peruntukan kewangan: peruntukan diluluskan, nilai perolehan selesai, jumlah permohonan dalam proses (pending), dan baki bersih yang wajib dibelanjakan sebelum tarikh tutup.`
+        ],
+        pitfall: `Menggunakan angka kasar transkrip audio ("sekitar 80 peratus dan baki 600 ribu") atau mencampuradukkan jumlah kes disaring dengan jumlah individu belum didiagnos.`
+      },
+      4: {
+        kicker: `Pintu 4 daripada 4`,
+        title: `Audit Penandaan Klausa Tindakan (Action Clauses)`,
+        summary: `Mengharamkan ayat "melepaskan batuk di tangga". Setiap perenggan yang melibatkan keputusan atau arahan wajib mempunyai penanda Tindakan: yang mengikat pelaksana, ukuran, dan tempoh masa.`,
+        checks: [
+          `Elakkan menutup perenggan arahan dengan label "Makluman" semata-mata.`,
+          `Pastikan setiap lajur/penanda Tindakan mengandungi 4 unsur: Siapa + Apa + Ukuran + Bila.`,
+          `Wujudkan mekanisme akauntabiliti susulan — contohnya pelantikan Pegawai Titik Fokus (PIC) di setiap fasiliti bagi laporan bulanan kes abnormal.`
+        ],
+        pitfall: `Menulis "Tindakan: Semua Pihak Berkaitan" pada arahan yang sebenarnya memerlukan Ketua Unit IT dan Pengurus Kewangan menyelaras penutupan baki sebelum 15 Disember.`
+      }
+    };
+
+    const matrixScenarios = [
+      {
+        id: `sc-1`,
+        cat: `tadbir`,
+        catLabel: `Tadbir Urus & Teguran`,
+        title: `Alasan Ketiadaan Unit Khusus Untuk Mengelak Pelaksanaan`,
+        before: `Mesyuarat mengambil maklum bahawa sebuah fasiliti belum dapat melaksanakan saringan program kerana ketiadaan unit pesakit luar. Perkara ini diambil maklum.`,
+        beforeDefect: `Kecacatan: Teguran Pengerusi dipadam; alasan tidak munasabah disahkan sebagai "Makluman"; tiada tindakan susulan dan tiada tempoh masa.`,
+        after: `Mesyuarat tidak menerima alasan ketiadaan unit pesakit luar sebagai halangan pelaksanaan kerana saringan boleh dijalankan secara oportunistik di wad, klinik pakar, atau zon kecemasan sedia ada. Pengerusi mengarahkan Pengarah fasiliti berkenaan meneliti semula pengoperasian segera dan mengemukakan pelan pelaksanaan kepada urus setia dalam tempoh 14 hari. Sekiranya isu masih berulang, Pengarah fasiliti dikehendaki hadir sendiri membentangkan penjelasan dalam mesyuarat akan datang. [Tindakan: Pengarah Fasiliti Terlibat & Ketua Bahagian Perkhidmatan — Tempoh: 14 hari dari tarikh mesyuarat]`,
+        afterPass: `Lulus Audit: Mengandungi ketegasan lisan Pengerusi, skop alternatif operasi, pelaksana spesifik (Pengarah Fasiliti), dan tarikh akhir 14 hari.`
+      },
+      {
+        id: `sc-2`,
+        cat: `kewangan`,
+        catLabel: `Kewangan & Perolehan`,
+        title: `Baki Peruntukan Kewangan & Penyelarasan Papan Pemuka (Dashboard)`,
+        before: `Mesyuarat dimaklumkan terdapat baki peruntukan tahun lalu yang masih belum dibelanjakan dan daerah diminta cuba menghabiskannya sebelum hujung tahun.`,
+        beforeDefect: `Kecacatan: Angka kewangan sebenar hilang; tiada tarikh akhir mutlak; isu kelewatan kemas kini sistem pelaporan tidak direkodkan.`,
+        after: `Mesyuarat mengambil maklum jumlah keseluruhan peruntukan terkumpul adalah sebanyak RM889,043.15 dengan nilai perolehan selesai RM116,284.14, baki terkumpul RM772,759.01, dan permohonan sedang diproses (pending) sebanyak RM164,585.00. Selaras dengan garis panduan perolehan semasa, semua PTJ berbaki dikehendaki melengkapkan permohonan dan membelanjakan baki peruntukan tahun lalu selewat-lewatnya pada 15 Disember 2026. Ketua Unit Kewangan dan penyelaras program hendaklah menyelaraskan rekod perbelanjaan sebenar dalam papan pemuka sebelum tarikh tutup bagi mengelakkan pertindihan permohonan. [Tindakan: Semua Ketua PTJ Berbaki & Penyelaras Kewangan — Tarikh Akhir: 15 Disember 2026]`,
+        afterPass: `Lulus Audit: Angka disahkan tepat dari slaid rasmi, tarikh tutup mutlak 15 Disember dinyatakan, dan tindakan penyelarasan sistem ditetapkan.`
+      },
+      {
+        id: `sc-3`,
+        cat: `operasi`,
+        catLabel: `Operasi & Data`,
+        title: `Keciciran Susulan Kes Abnormal & Pendaftaran Sistem`,
+        before: `Terdapat perbezaan antara jumlah kes abnormal yang dikesan semasa saringan dengan kes yang didaftarkan. Unit berkaitan diminta memantau perkara ini.`,
+        beforeDefect: `Kecacatan: Menyembunyikan kadar keciciran 50% (gap kritikal); tiada mekanisme susulan; tiada had masa pendaftaran.`,
+        after: `Mesyuarat mengambil maklum jurang ketara dalam susulan kes berisiko apabila hanya sekitar 5,000 kes baharu didaftarkan berbanding lebih 9,000 kes glukosa abnormal yang dikesan semasa saringan lapangan. Bagi menutup risiko keciciran (loss to follow-up), setiap fasiliti diwajibkan melantik seorang Pegawai Titik Fokus (PIC) untuk memantau kehadiran rujukan secara manual dari semasa ke semasa sementara integrasi sistem dibangunkan, serta memastikan kes yang disahkan didaftarkan ke dalam registri dalam tempoh tidak melebihi 30 hari. Laporan bulanan status pengesanan hendaklah dibentangkan pada setiap mesyuarat berkala. [Tindakan: Ketua Unit Kesihatan Awam & Semua Ketua PTJ — Tempoh: Pelantikan PIC serta-merta & Pendaftaran <= 30 hari]`,
+        afterPass: `Lulus Audit: Fakta jurang data tepat, tanggungjawab PIC dinamakan, tempoh 30 hari jelas, dan pelaporan bulanan diwajibkan.`
+      },
+      {
+        id: `sc-4`,
+        cat: `tadbir`,
+        catLabel: `Tadbir Urus & Teguran`,
+        title: `Maklum Balas Bertulis Tidak Menjawab Persoalan & Fasiliti Tiada Maklum Balas`,
+        before: `Sebanyak 9 daripada 12 fasiliti telah melaksanakan pemantauan kesihatan staf, manakala selebihnya sedang merancang pelaksanaan pada tahun hadapan.`,
+        beforeDefect: `Kecacatan: Tidak menyatakan siapa 3 fasiliti yang tiada maklum balas; ayat menyembunyikan kelewatan pelaporan.`,
+        after: `Mesyuarat menegur kualiti maklum balas bertulis beberapa PTJ yang sekadar menyenaraikan aktiviti tanpa menjawab persoalan pematuhan minit lalu. Bagi pelaksanaan pemantauan kesihatan warga kerja, sebanyak 9 daripada 12 fasiliti telah melaksanakan pemantauan aktif, manakala 3 fasiliti iaitu Fasiliti A, Fasiliti B, dan Fasiliti C gagal mengemukakan sebarang maklum balas rasmi. Ketiga-tiga fasiliti berkenaan diarah mengemukakan status penuh beserta mekanisme laluan keutamaan staf kepada urus setia dalam tempoh 7 hari bekerja. [Tindakan: Pengarah Fasiliti A, B & C serta Unit KPAS — Tempoh: 7 hari bekerja]`,
+        afterPass: `Lulus Audit: Teguran kualiti maklum balas direkodkan, 3 fasiliti gagal dinamakan secara jelas, dan tempoh 7 hari bekerja dikuatkuasakan.`
+      },
+      {
+        id: `sc-5`,
+        cat: `operasi`,
+        catLabel: `Operasi & Data`,
+        title: `Parameter Ujian Kritikal Dilangkau Kerana Berstatus Pilihan`,
+        before: `Saringan profil lipid didapati agak rendah di beberapa daerah kerana ujian tersebut bersifat pilihan di lapangan. Petugas digalakkan membuat ujian tersebut jika ada masa.`,
+        beforeDefect: `Kecacatan: Menggunakan kata "digalakkan" pada isu klinikal berisiko tinggi (prevalens abnormal 23.5%); tiada tindakan pembetulan sistem.`,
+        after: `Mesyuarat memandang serius kadar ujian kolesterol yang hanya mencapai liputan 57.3% (66,188 daripada 115,550 individu) walaupun kadar pengesanan kolesterol tinggi mencecah 23.5% (15,573 kes). Keadaan ini berpunca daripada tetapan medan pilihan dalam sistem pelaporan lapangan yang menyebabkan ujian dilangkau semasa kesesakan klien. Pengerusi mengarahkan supaya saringan kolesterol diwajibkan bagi setiap klien layak menggunakan peruntukan dan bekalan sedia ada, serta memohon bahagian digital menjadikan medan tersebut mandatori (kelengkapan >= 50% sebagai penanda aras minimum 2027). [Tindakan: Semua Ketua PTJ (Pelaksanaan Mandatori Serta-Merta) & Unit Penyelaras Negeri (Permohonan Teknikal ke Bahagian Digital)]`,
+        afterPass: `Lulus Audit: Angka slaid 57.3% dan 23.5% disahkan tepat, arahan mandatori ditegaskan, dan tindakan susulan teknikal diasingkan.`
+      }
+    ];
+
+    const checklistGroups = [
+      {
+        gate: `Pintu 1: Integriti Sumber & Substantif`,
+        items: [
+          { id: `chk-1`, title: `Semua 3 lapisan sumber telah dimuat naik & dipetakan`, hint: `Transkrip lisan, slaid pembentangan rasmi, serta surat panggilan/maklum balas lalu telah dirujuk.` },
+          { id: `chk-2`, title: `Keputusan lisan mengatasi maklum balas bertulis jika bercanggah`, hint: `Penolakan atau pindaan arahan oleh Pengerusi semasa mesyuarat telah dikemas kini dalam draf.` },
+          { id: `chk-3`, title: `Isu akar umbi (root cause) direkodkan, bukan sekadar aktiviti`, hint: `Kekangan seperti kekurangan kapasiti, kebergantungan pegawai, atau jurang sistem dinyatakan secara jujur.` },
+          { id: `chk-4`, title: `Tiada pelanggaran keselamatan maklumat atau klasifikasi`, hint: `Dokumen berperingkat tidak dimuat naik ke platform awam tidak terkawal.` }
+        ]
+      },
+      {
+        gate: `Pintu 2: Tadbir Urus, Teguran & Format PKPA Bil. 2/1991`,
+        items: [
+          { id: `chk-5`, title: `Susunan 6 bahagian utama PKPA Bil. 2/1991 lengkap & teratur`, hint: `Perutusan, Pengesahan Minit, Perkara Berbangkit, Pembentangan, Hal-Hal Lain, dan Penutup.` },
+          { id: `chk-6`, title: `Hierarki kehadiran & gelaran rasmi jawatan disemak tepat`, hint: `Nama, gred/jawatan, dan agensi disemak berdasarkan surat panggilan, bukan ejaan fonetik transkrip.` },
+          { id: `chk-7`, title: `Teguran Pengerusi direkodkan tanpa pencairan nada`, hint: `Arahan tegas atau amaran tadbir urus tidak ditukar menjadi ayat diplomatik yang kabur.` },
+          { id: `chk-8`, title: `Senarai PTJ/Unit yang gagal memberi maklum balas dinamakan spesifik`, hint: `Tiada penyembunyian kegagalan di sebalik perkataan umum seperti "beberapa pihak".` }
+        ]
+      },
+      {
+        gate: `Pintu 3: Ketepatan Angka & Kewangan`,
+        items: [
+          { id: `chk-9`, title: `Setiap angka kuantitatif disahkan terhadap Slaid Rasmi`, hint: `Tiada angka bundar daripada ucapan lisan atau ralat perpuluhan ASR yang terlepas.` },
+          { id: `chk-10`, title: `Pembilang dan penyebut (denominator) jelas & konsisten`, hint: `Jumlah aktiviti keseluruhan dibezakan daripada jumlah individu unik atau kohort sasaran.` },
+          { id: `chk-11`, title: `Pecahan kewangan & baki peruntukan tepat hingga sen`, hint: `Peruntukan, perolehan selesai, permohonan pending, dan baki bersih sepadan dengan penyata.` },
+          { id: `chk-12`, title: `Nombor perenggan rujukan Perkara Berbangkit disahkan betul`, hint: `Setiap perkara berbangkit merujuk tepat nombor perenggan minit mesyuarat terdahulu.` }
+        ]
+      },
+      {
+        gate: `Pintu 4: Penandaan Klausa Tindakan & Bahasa`,
+        items: [
+          { id: `chk-13`, title: `Semua arahan berakhir dengan lajur/tag Tindakan: yang khusus`, hint: `Tiada arahan kritikal yang ditutup secara cuai dengan label "Makluman".` },
+          { id: `chk-14`, title: `Setiap klausa tindakan memenuhi Formula 4 Unsur Wajib`, hint: `Mengandungi Siapa (jawatan/PTJ), Apa (kata kerja aktif), Ukuran, dan Bila (tarikh akhir tegas).` },
+          { id: `chk-15`, title: `Gaya bahasa rasmi sektor awam yang formal dan neutral`, hint: `Menggunakan ayat pasif/rasmi yang tepat tanpa kata ganti diri pertama atau bahasa slanga.` },
+          { id: `chk-16`, title: `Blok penyediaan, semakan dan pengesahan tandatangan lengkap`, hint: `Ruangan Disediakan oleh, Disemak oleh, dan Disahkan oleh Pengerusi tersedia pada halaman akhir.` }
+        ]
+      }
+    ];
+
+    // --- GLOBAL STATE ---
+    let appState = {
+      selectedLayer: 1,
+      selectedGate: 1,
+      matrixFilter: `semua`,
+      durationMin: 180,
+      bitrateKbps: 64,
+      ctxMeeting: ``,
+      ctxAgency: ``,
+      ctxChair: ``,
+      checkedItems: {},
+      officerNotes: ``
+    };
+
+    // --- STATE PERSISTENCE HELPERS (localStorage) ---
+    const STORAGE_KEY = `minitMesyuarat_v1`;
+    let persistTimer = null;
+    function persistState() {
+      clearTimeout(persistTimer);
+      persistTimer = setTimeout(function () {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appState)); } catch (err) { /* storan disekat — abaikan */ }
+      }, 250);
+    }
+
+    async function loadSavedState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const saved = JSON.parse(raw);
+          if (saved && typeof saved === `object`) appState = Object.assign({}, appState, saved);
+        }
+      } catch (err) { /* guna nilai lalai */ }
+    }
+
+    // --- SECTION 0: HIERARCHY LAYER SELECTOR ---
+    function selectLayer(layerId) {
+      appState.selectedLayer = layerId;
+      for (let i = 1; i <= 3; i++) {
+        const btn = document.getElementById(`layer-btn-` + i);
+        if (btn) {
+          if (i === layerId) {
+            btn.classList.add(`is-selected`);
+          } else {
+            btn.classList.remove(`is-selected`);
+          }
+        }
+      }
+      const panel = document.getElementById(`layer-detail-panel`);
+      const data = layerData[layerId];
+      if (!panel || !data) return;
+
+      panel.innerHTML = `
+        <div>
+          <span class="status-tag status-tag--emerald">${data.badge}</span>
+          <h3 style="margin:var(--space-sm) 0 0; font-size:1.25rem; font-weight:800; color:var(--primary);">${data.title}</h3>
+        </div>
+        <div>
+          <div class="kpi-label">Bidang Kuasa Pengesahan</div>
+          <p style="margin:0; font-size:0.9375rem;">${data.authority}</p>
+        </div>
+        <div class="inset inset--warning" style="background:var(--background); padding:var(--space-sm) var(--space-md);">
+          <div class="kpi-label" style="color:var(--warning);">Peraturan Resolusi Konflik</div>
+          <p style="margin:0; font-size:0.875rem;">${data.conflictRule}</p>
+        </div>
+        <div>
+          <div class="kpi-label">Contoh Aplikasi Sektor Awam</div>
+          <p style="margin:0; font-size:0.875rem; color:var(--on-surface-variant);">${data.example}</p>
+        </div>
+      `;
+      persistState();
+    }
+
+    // --- MODULE 1: AUDIO SIZE & BITRATE CALCULATOR ---
+    function syncDurationFromSlider(val) {
+      const parsed = Math.max(15, Math.min(480, Number(val) || 180));
+      appState.durationMin = parsed;
+      const numEl = document.getElementById(`calc-duration-num`);
+      if (numEl) numEl.value = parsed;
+      updateAudioCalculation();
+    }
+
+    function syncDurationFromNumber(val) {
+      const parsed = Math.max(15, Math.min(480, Number(val) || 180));
+      appState.durationMin = parsed;
+      const sliderEl = document.getElementById(`calc-duration-slider`);
+      if (sliderEl) sliderEl.value = Math.min(300, Math.max(30, parsed));
+      updateAudioCalculation();
+    }
+
+    function updateAudioCalculation() {
+      const selectEl = document.getElementById(`calc-bitrate-select`);
+      if (selectEl) {
+        appState.bitrateKbps = Number(selectEl.value) || 64;
+      }
+
+      const minutes = appState.durationMin;
+      const seconds = minutes * 60;
+      const hoursText = (minutes / 60).toFixed(1);
+      // Size in MB: (kbps * seconds) / (8 * 1024)
+      const sizeMB = (appState.bitrateKbps * seconds) / 8192;
+      const pctOfLimit = (sizeMB / 200) * 100;
+
+      const hintEl = document.getElementById(`calc-hours-hint`);
+      if (hintEl) hintEl.textContent = `Bersamaan ` + hoursText + ` jam (` + seconds.toLocaleString(`ms-MY`) + ` saat)`;
+
+      const mbEl = document.getElementById(`calc-output-mb`);
+      if (mbEl) mbEl.textContent = sizeMB.toFixed(1) + ` MB`;
+
+      const pctEl = document.getElementById(`calc-pct-label`);
+      if (pctEl) pctEl.textContent = pctOfLimit.toFixed(1) + `%`;
+
+      const meterEl = document.getElementById(`calc-meter-fill`);
+      if (meterEl) {
+        meterEl.style.width = Math.min(100, pctOfLimit).toFixed(1) + `%`;
+        if (sizeMB > 200) {
+          meterEl.classList.add(`is-over`);
+        } else {
+          meterEl.classList.remove(`is-over`);
+        }
+      }
+
+      const badgeEl = document.getElementById(`calc-status-badge`);
+      const adviceEl = document.getElementById(`calc-advice-text`);
+      if (badgeEl && adviceEl) {
+        if (sizeMB <= 160) {
+          badgeEl.innerHTML = `<span class="status-tag status-tag--emerald">LULUS MUAT NAIK TUNGGAL</span>`;
+          adviceEl.textContent = `Fail muat naik terus tanpa pemecahan (` + pctOfLimit.toFixed(1) + `% daripada had 200MB).`;
+        } else if (sizeMB <= 200) {
+          badgeEl.innerHTML = `<span class="status-tag status-tag--warning">HAMPIR HAD 200MB</span>`;
+          adviceEl.textContent = `Muat naik tunggal dibenarkan, tetapi disyorkan turun ke 64kbps Mono bagi kestabilan pemprosesan.`;
+        } else {
+          const parts = Math.ceil(sizeMB / 150);
+          badgeEl.innerHTML = `<span class="status-tag status-tag--error">MELEBIHI HAD 200MB</span>`;
+          adviceEl.textContent = `Fail akan ditolak. Tukar kepada 64kbps Mono atau pecahkan kepada ` + parts + ` bahagian (~` + (sizeMB / parts).toFixed(0) + ` MB setiap bahagian).`;
+        }
+      }
+
+      persistState();
+    }
+
+    // --- MODULE 2: PROMPT BANK & COPY TO CLIPBOARD ---
+    function getPromptTemplates() {
+      const mName = appState.ctxMeeting.trim() || `[NAMA MESYUARAT, CTH: MESYUARAT PENGURUSAN BIL. 2/2026]`;
+      const agency = appState.ctxAgency.trim() || `[NAMA KEMENTERIAN / JABATAN / PBT / AGENSI]`;
+      const chair = appState.ctxChair.trim() || `[GELARAN PENGERUSI]`;
+
+      const p1 = `PERANAN: Anda ialah Pegawai Urus Setia kanan sektor awam yang pakar dalam tadbir urus rekod bagi ${agency}.
+TUGAS: Analisis keseluruhan TRANSKRIP LISAN bagi ${mName} sebagai PUNCA KUASA UTAMA (Ground Truth).
+
+ARAHAN EKSTRAKSI:
+1. Asingkan dengan tegas antara:
+   (a) ARAHAN MANDATORI & KETETAPAN ${chair} (keputusan muktamad, teguran keras, penolakan alasan, tarikh akhir tetap).
+   (b) KOMITMEN LISAN AHLI MESYUARAT (janji tindakan oleh Ketua PTJ/Bahagian/Unit).
+   (c) PERBINCANGAN / CADANGAN BIASA (belum diputuskan).
+2. Jangan cairkan nada ketegasan ${chair}. Jika ${chair} menegur jawapan yang tidak menjawab soalan atau menolak alasan ketiadaan fasiliti/kakitangan, kekalkan maksud dan ketegasan arahan tersebut.
+3. Bagi setiap item, wajib sertakan:
+   - Petikan atau rujukan bukti lisan (speaker/konteks topik).
+   - Nama PTJ / Bahagian / Pegawai yang bertanggungjawab secara spesifik.
+   - Tarikh akhir atau tempoh masa yang disebut secara lisan.
+
+FORMAT OUTPUT: Senarai bernombor mengikut urutan agenda bersama jadual ringkasan [Topik | Jenis (Arahan/Teguran/Komitmen) | Pelaksana Spesifik | Tarikh Akhir].`;
+
+      const p2 = `PERANAN: Anda ialah Juruaudit Data Sektor Awam.
+TUGAS: Lakukan VERIFIKASI SILANG (Cross-Check) antara sumber TRANSKRIP LISAN dengan SLAID PEMBENTANGAN RASMI serta DOKUMEN MAKLUM BALAS LALU bagi ${mName} (${agency}).
+
+SEMAKAN WAJIB KE ATAS 4 ZON RISIKO:
+1. ANGKA KUANTITATIF & PERATUSAN KPI: Bandingkan setiap angka yang disebut secara lisan dengan jadual rasmi pada slaid. Kesan ralat pengecaman suara (cth: "96%" vs "9.6%"), pembundaran lisan ("sekitar 150 ribu" vs "153,649"), serta bezakan angka individu unik vs jumlah aktiviti berulang.
+2. PENYATA KEWANGAN & PERUNTUKAN: Sahkan jumlah peruntukan diluluskan, nilai perolehan selesai, jumlah permohonan dalam proses (pending), dan baki bersih yang masih perlu dibelanjakan.
+3. PENJELASAN PERKARA BERBANGKIT: Semak sama ada bilangan PTJ yang dilaporkan "selesai" dalam rumusan maklum balas bertulis sepadan dengan senarai fasiliti yang gagal menjawab atau tidak hadir semasa mesyuarat.
+4. PEMILIKAN DATA: Apabila terdapat percanggahan angka, gunakan SLAID RASMI; apabila terdapat percanggahan arahan atau status pengesahan, gunakan TRANSKRIP LISAN ${chair}.
+
+FORMAT OUTPUT: Jadual Matriks Percanggahan [Perkara | Versi Transkrip Lisan | Versi Slaid / Maklum Balas | Status Penentu & Nilai Sah yang Mesti Digunakan dalam Minit].`;
+
+      const p3 = `PERANAN: Anda ialah Urus Setia Utama ${agency} yang menyediakan draf rasmi minit mesyuarat mengikut Pekeliling Kemajuan Pentadbiran Awam (PKPA) Bil. 2 Tahun 1991.
+TUGAS: Jana draf minit lengkap bagi ${mName} berpandukan Hierarki Integriti (Transkrip Lisan untuk arahan, Slaid Rasmi untuk angka, Surat Panggilan/Agenda untuk hierarki kehadiran & nombor perenggan lalu).
+
+STRUKTUR WAJIB PKPA BIL. 2/1991:
+- Tajuk Rasmi, Tarikh, Masa, dan Tempat.
+- Senarai Kehadiran mengikut kekananan jawatan (Pengerusi, Ahli-ahli Hadir mengikut bahagian/daerah/agensi, Turut Hadir, Urus Setia, Tidak Hadir Dengan Maaf).
+- 1. PERUTUSAN PENGERUSI
+- 2. PENGESAHAN MINIT MESYUARAT YANG LALU (nyatakan pindaan jika ada).
+- 3. PERKARA-PERKARA BERBANGKIT (wajib memetik nombor perenggan minit lalu, status semasa PTJ yang spesifik termasuk senarai yang tiada maklum balas, dan arahan lanjutan).
+- 4. PEMBENTANGAN KERTAS KERJA / LAPORAN PRESTASI (gunakan 100% angka yang telah disahkan dari Slaid Rasmi).
+- 5. HAL-HAL LAIN
+- 6. PENUTUP (masa mesyuarat ditangguhkan) + Blok Tandatangan (Disediakan oleh / Disemak oleh / Disahkan oleh).
+
+SYARAT BAHASA & KLAUSA TINDAKAN:
+- Gunakan Bahasa Melayu rasmi perkhidmatan awam yang formal, tepat, dan neutral (elakkan kata ganti diri pertama seperti "saya/kami").
+- HARAMKAN ayat pasif yang tergantung. Setiap arahan wajib ditutup dengan penanda "Tindakan: [Siapa/PTJ Spesifik] — [Ukuran/Output] — [Tarikh Akhir]" dan gunakan "Makluman" hanya untuk pemakluman tanpa tindakan.`;
+
+      const p4 = `PERANAN: Pakar Pemformatan Dokumen Rasmi Sektor Awam.
+TUGAS: Tukarkan draf minit ${mName} (${agency}) yang telah diaudit di atas kepada struktur dokumen sedia eksport ke Microsoft Word (.docx) / Google Docs tanpa sebarang kehilangan kandungan.
+
+SPESIFIKASI PEMFORMATAN DOKUMEN RASMI:
+1. Guna fon Arial saiz 12pt (atau Times New Roman 12pt mengikut amalan jabatan), jarak baris 1.5, dan jajar kiri-kanan (Justified) untuk perenggan teks.
+2. Tajuk utama menggunakan huruf besar tebal (Bold) dan berpusat; tajuk seksyen utama (1.0 hingga 6.0) menggunakan penomboran perpuluhan bertingkat yang konsisten (cth: 3.1, 3.1.1, 3.1.2).
+3. Susun Senarai Kehadiran dalam jadual tanpa garisan luar yang sesak: Kolum 1 (Bil.), Kolum 2 (Nama & Gelaran Penuh), Kolum 3 (Jawatan / Bahagian / Agensi).
+4. Bagi setiap perenggan yang mempunyai penanda "Tindakan:", letakkan ia sejajar ke kanan atau di dalam baris berasingan berhuruf tebal (Bold) di bawah perenggan berkaitan supaya mudah dikesan semasa semakan susulan.
+5. Sediakan templat Jadual Maklum Balas Minit Mesyuarat di bahagian lampiran akhir mengandungi 4 lajur: [Bil. / Perenggan | Perkara & Ketetapan | Tindakan | Maklum Balas / Status Terkini].
+6. Akhiri halaman terakhir dengan blok tandatangan rasmi 3 peringkat: Disediakan oleh (Urus Setia), Disemak oleh (Ketua Penyelaras), dan Disahkan oleh (${chair}).`;
+
+      return [p1, p2, p3, p4];
+    }
+
+    function updatePromptPlaceholders() {
+      const mEl = document.getElementById(`ctx-meeting`);
+      const aEl = document.getElementById(`ctx-agency`);
+      const cEl = document.getElementById(`ctx-chair`);
+      if (mEl) appState.ctxMeeting = mEl.value;
+      if (aEl) appState.ctxAgency = aEl.value;
+      if (cEl) appState.ctxChair = cEl.value;
+
+      const prompts = getPromptTemplates();
+      for (let i = 0; i < 4; i++) {
+        const pre = document.getElementById(`prompt-text-` + (i + 1));
+        if (pre) pre.textContent = prompts[i];
+      }
+      persistState();
+    }
+
+    function copyPromptById(preId, feedbackId) {
+      const pre = document.getElementById(preId);
+      if (!pre) return;
+      const text = pre.textContent;
+      performClipboardCopy(text, function () {
+        const fb = document.getElementById(feedbackId);
+        if (fb) {
+          fb.classList.add(`is-visible`);
+          setTimeout(function () {
+            fb.classList.remove(`is-visible`);
+          }, 2200);
+        }
+      });
+    }
+
+    function copyStaticSnippet(text, btn) {
+      performClipboardCopy(text, function () {
+        if (!btn) return;
+        const origHtml = btn.innerHTML;
+        btn.innerHTML = `<i data-lucide="check" style="width:16px;height:16px;" aria-hidden="true"></i><span>Disalin!</span>`;
+        if (window.lucide) window.lucide.createIcons();
+        setTimeout(function () {
+          btn.innerHTML = origHtml;
+          if (window.lucide) window.lucide.createIcons();
+        }, 1800);
+      });
+    }
+
+    function performClipboardCopy(text, onDone) {
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === `function`) {
+        navigator.clipboard.writeText(text).then(onDone).catch(function () {
+          fallbackCopyText(text, onDone);
+        });
+      } else {
+        fallbackCopyText(text, onDone);
+      }
+    }
+
+    function fallbackCopyText(text, onDone) {
+      const ta = document.createElement(`textarea`);
+      ta.value = text;
+      ta.style.position = `fixed`;
+      ta.style.opacity = `0`;
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand(`copy`);
+      } catch (e) {
+        // Ignore if blocked
+      }
+      document.body.removeChild(ta);
+      if (typeof onDone === `function`) onDone();
+    }
+
+    // --- MODULE 3: AUDIT 4 PINTU & MATRIX ---
+    function selectGate(gateId) {
+      appState.selectedGate = gateId;
+      for (let i = 1; i <= 4; i++) {
+        const btn = document.getElementById(`gate-btn-` + i);
+        if (btn) {
+          if (i === gateId) btn.classList.add(`is-active`);
+          else btn.classList.remove(`is-active`);
+        }
+      }
+      const panel = document.getElementById(`gate-detail-panel`);
+      const data = gateData[gateId];
+      if (!panel || !data) return;
+
+      const listHtml = data.checks.map(function (item) {
+        return `<li>${item}</li>`;
+      }).join(``);
+
+      panel.innerHTML = `
+        <div class="kpi-label" style="color:var(--tertiary);">${data.kicker}</div>
+        <h4 style="margin:var(--space-xs) 0 var(--space-sm); font-size:1.25rem; font-weight:800; color:var(--primary);">${data.title}</h4>
+        <p style="margin:0;">${data.summary}</p>
+        <div class="gate-two-col">
+          <div class="gate-box" style="border-top:3px solid var(--secondary);">
+            <div class="kpi-label" style="color:var(--secondary);">Kriteria Pengauditan Wajib</div>
+            <ul class="detail-list" style="font-size:0.9375rem;">${listHtml}</ul>
+          </div>
+          <div class="gate-box" style="border-top:3px solid var(--error);">
+            <div class="kpi-label" style="color:var(--error);">Contoh Kegagalan Audit Lazim</div>
+            <p style="margin:0; font-size:0.9375rem;">${data.pitfall}</p>
+          </div>
+        </div>
+      `;
+      persistState();
+    }
+
+    function filterMatrix(cat, clickedBtn) {
+      appState.matrixFilter = cat;
+      const filterBtns = [`filter-all`, `filter-tadbir`, `filter-kewangan`, `filter-operasi`];
+      filterBtns.forEach(function (id) {
+        const b = document.getElementById(id);
+        if (b) b.classList.remove(`is-active`);
+      });
+      if (clickedBtn) clickedBtn.classList.add(`is-active`);
+      renderMatrixList();
+      persistState();
+    }
+
+    function renderMatrixList() {
+      const container = document.getElementById(`matrix-list-container`);
+      if (!container) return;
+
+      const filtered = matrixScenarios.filter(function (sc) {
+        return appState.matrixFilter === `semua` || sc.cat === appState.matrixFilter;
+      });
+
+      container.innerHTML = filtered.map(function (sc, idx) {
+        return `
+          <article class="matrix-card">
+            <div class="matrix-card-head">
+              <strong style="color:var(--primary); font-size:1rem;">Senario ${idx + 1}: ${sc.title}</strong>
+              <span class="status-tag">${sc.catLabel}</span>
+            </div>
+            <div class="matrix-compare">
+              <div class="matrix-col matrix-col--before">
+                <span class="matrix-badge matrix-badge--before">Sebelum Audit (Ditolak)</span>
+                <p class="matrix-quote">&ldquo;${sc.before}&rdquo;</p>
+                <p class="matrix-diagnosis"><strong>Diagnosis:</strong> ${sc.beforeDefect}</p>
+              </div>
+              <div class="matrix-col matrix-col--after">
+                <span class="matrix-badge matrix-badge--after">Selepas Audit Without Mercy (Lulus)</span>
+                <p class="matrix-quote">&ldquo;${sc.after}&rdquo;</p>
+                <p class="matrix-diagnosis" style="color:var(--on-secondary-container);"><strong>Nilai Audit:</strong> ${sc.afterPass}</p>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join(``);
+    }
+
+    // --- MODULE 4: INTERACTIVE SELF-AUDIT CHECKLIST ---
+    function renderChecklist() {
+      const container = document.getElementById(`checklist-items-container`);
+      if (!container) return;
+
+      container.innerHTML = checklistGroups.map(function (grp, gIdx) {
+        const checkedInGroup = grp.items.filter(function (it) {
+          return Boolean(appState.checkedItems[it.id]);
+        }).length;
+
+        const itemsHtml = grp.items.map(function (it) {
+          const isChecked = Boolean(appState.checkedItems[it.id]);
+          return `
+            <label class="check-item ${isChecked ? `is-checked` : ``}" for="${it.id}">
+              <input type="checkbox" class="check-box" id="${it.id}" ${isChecked ? `checked` : ``} onchange="toggleChecklistItem('${it.id}', this.checked)">
+              <span>
+                <span class="check-text-title">${it.title}</span>
+                <span class="check-text-hint">${it.hint}</span>
+              </span>
+            </label>
+          `;
+        }).join(``);
+
+        return `
+          <div class="checklist-group">
+            <h3 class="checklist-group-title">
+              <span>${grp.gate}</span>
+              <span class="status-tag ${checkedInGroup === grp.items.length ? `status-tag--emerald` : ``}">${checkedInGroup} / ${grp.items.length}</span>
+            </h3>
+            <div>${itemsHtml}</div>
+          </div>
+        `;
+      }).join(``);
+
+      updateChecklistMetrics();
+    }
+
+    function toggleChecklistItem(itemId, checked) {
+      appState.checkedItems[itemId] = Boolean(checked);
+      renderChecklist();
+      persistState();
+    }
+
+    function updateChecklistMetrics() {
+      const total = 16;
+      let count = 0;
+      checklistGroups.forEach(function (grp) {
+        grp.items.forEach(function (it) {
+          if (appState.checkedItems[it.id]) count++;
+        });
+      });
+      const pct = Math.round((count / total) * 100);
+      const remaining = total - count;
+
+      const scoreEl = document.getElementById(`cl-score-display`);
+      const pctEl = document.getElementById(`cl-pct-display`);
+      const meterEl = document.getElementById(`cl-meter-fill`);
+      const remEl = document.getElementById(`cl-remaining-display`);
+      const badgeEl = document.getElementById(`cl-readiness-badge`);
+
+      const sideScore = document.getElementById(`sidebar-score-text`);
+      const sidePct = document.getElementById(`sidebar-pct-text`);
+      const sideFill = document.getElementById(`sidebar-progress-fill`);
+      const sideBar = document.getElementById(`sidebar-progressbar`);
+
+      if (scoreEl) scoreEl.textContent = count + ` / ` + total;
+      if (pctEl) pctEl.textContent = pct + `%`;
+      if (meterEl) meterEl.style.width = pct + `%`;
+      if (remEl) remEl.textContent = remaining === 0 ? `Selesai semua!` : remaining + ` kriteria lagi`;
+
+      if (sideScore) sideScore.textContent = count + ` / ` + total + ` Item`;
+      if (sidePct) sidePct.textContent = pct + `%`;
+      if (sideFill) sideFill.style.width = pct + `%`;
+      if (sideBar) sideBar.setAttribute(`aria-valuenow`, String(pct));
+
+      if (badgeEl) {
+        if (count === total) {
+          badgeEl.innerHTML = `<span class="status-tag status-tag--emerald">SEDIA DISERAHKAN KEPADA PENGERUSI</span>`;
+        } else if (count >= 10) {
+          badgeEl.innerHTML = `<span class="status-tag status-tag--warning">PERLU SEMAKAN LANJUT</span>`;
+        } else {
+          badgeEl.innerHTML = `<span class="status-tag status-tag--error">BELUM SEDIA DISERAHKAN</span>`;
+        }
+      }
+    }
+
+    function saveChecklistNotes(val) {
+      appState.officerNotes = val;
+      persistState();
+    }
+
+    function handleResetChecklist(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.innerHTML = `<i data-lucide="alert-triangle" style="width:16px;height:16px;" aria-hidden="true"></i><span>Klik Sekali Lagi Untuk Sah Reset</span>`;
+        if (window.lucide) window.lucide.createIcons();
+        setTimeout(function () {
+          if (btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            btn.innerHTML = `<i data-lucide="rotate-ccw" style="width:16px;height:16px;" aria-hidden="true"></i><span>Set Semula Senarai Semak</span>`;
+            if (window.lucide) window.lucide.createIcons();
+          }
+        }, 4000);
+        return;
+      }
+
+      btn.dataset.armed = `false`;
+      btn.innerHTML = `<i data-lucide="rotate-ccw" style="width:16px;height:16px;" aria-hidden="true"></i><span>Set Semula Senarai Semak</span>`;
+      appState.checkedItems = {};
+      appState.officerNotes = ``;
+      const ta = document.getElementById(`cl-officer-notes`);
+      if (ta) ta.value = ``;
+      renderChecklist();
+      persistState();
+      if (window.lucide) window.lucide.createIcons();
+
+      const msg = document.getElementById(`cl-action-msg`);
+      if (msg) {
+        msg.textContent = `Senarai semak telah ditetapkan semula.`;
+        setTimeout(function () { msg.textContent = ``; }, 3000);
+      }
+    }
+
+    function exportAuditLog() {
+      const mName = appState.ctxMeeting.trim() || `Mesyuarat Sektor Awam (Umum)`;
+      const agency = appState.ctxAgency.trim() || `Agensi / Jabatan Kerajaan`;
+      let totalChecked = 0;
+      const lines = [
+        `LOG SEMAKAN KENDIRI AUDIT MINIT MESYUARAT (PKPA BIL. 2/1991)`,
+        `================================================================`,
+        `Mesyuarat : ` + mName,
+        `Agensi    : ` + agency,
+        `Tarikh Log: ` + new Date().toLocaleDateString(`ms-MY`),
+        ``
+      ];
+
+      checklistGroups.forEach(function (grp) {
+        lines.push(`--- ` + grp.gate.toUpperCase() + ` ---`);
+        grp.items.forEach(function (it) {
+          const ok = Boolean(appState.checkedItems[it.id]);
+          if (ok) totalChecked++;
+          lines.push((ok ? `[LULUS] ` : `[BELUM] `) + it.title);
+        });
+        lines.push(``);
+      });
+
+      lines.push(`RINGKASAN SKOR: ` + totalChecked + ` / 16 kriteria dipatuhi (` + Math.round((totalChecked / 16) * 100) + `%)`);
+      if (appState.officerNotes && appState.officerNotes.trim()) {
+        lines.push(``);
+        lines.push(`CATATAN URUS SETIA:`);
+        lines.push(appState.officerNotes.trim());
+      }
+
+      const content = lines.join(`\n`);
+      const filename = `log_audit_minit_` + new Date().toISOString().slice(0, 10) + `.txt`;
+
+      try {
+        const blob = new Blob([content], { type: `text/plain;charset=utf-8` });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement(`a`);
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      } catch (e) { /* muat turun disekat */ }
+
+      // Sandaran: salin log ke papan klip jika Google Sites menyekat muat turun
+      performClipboardCopy(content, function () {});
+
+      const msg = document.getElementById(`cl-action-msg`);
+      if (msg) {
+        msg.textContent = `Log dijana (` + totalChecked + `/16) dan turut disalin ke papan klip. Jika fail tidak dimuat turun, tampal (Ctrl+V) ke Google Docs.`;
+        setTimeout(function () { msg.textContent = ``; }, 7000);
+      }
+    }
+
+    // --- SCROLL-SPY FOR SIDEBAR INDEX ---
+    function initScrollSpy() {
+      const sectionIds = [`pengenalan`, `modul-1`, `modul-2`, `modul-3`, `modul-4`];
+      if (!(`IntersectionObserver` in window)) return;
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            const activeId = entry.target.id;
+            document.querySelectorAll(`.nav-link`).forEach(function (link) {
+              if (link.dataset.nav === activeId) {
+                link.classList.add(`is-active`);
+              } else {
+                link.classList.remove(`is-active`);
+              }
+            });
+          }
+        });
+      }, { rootMargin: `-15% 0px -65% 0px`, threshold: 0.05 });
+
+      sectionIds.forEach(function (id) {
+        const el = document.getElementById(id);
+        if (el) observer.observe(el);
+      });
+    }
+
+    // --- INITIALIZATION ---
+    async function initApp() {
+      await loadSavedState();
+
+      // Restore inputs
+      const durSlider = document.getElementById(`calc-duration-slider`);
+      const durNum = document.getElementById(`calc-duration-num`);
+      const bitSelect = document.getElementById(`calc-bitrate-select`);
+      if (durSlider) durSlider.value = Math.min(300, Math.max(30, appState.durationMin));
+      if (durNum) durNum.value = appState.durationMin;
+      if (bitSelect) bitSelect.value = String(appState.bitrateKbps);
+
+      const mEl = document.getElementById(`ctx-meeting`);
+      const aEl = document.getElementById(`ctx-agency`);
+      const cEl = document.getElementById(`ctx-chair`);
+      if (mEl) mEl.value = appState.ctxMeeting || ``;
+      if (aEl) aEl.value = appState.ctxAgency || ``;
+      if (cEl) cEl.value = appState.ctxChair || ``;
+
+      const taEl = document.getElementById(`cl-officer-notes`);
+      if (taEl) taEl.value = appState.officerNotes || ``;
+
+      // Render dynamic sections
+      selectLayer(appState.selectedLayer || 1);
+      updateAudioCalculation();
+      updatePromptPlaceholders();
+      selectGate(appState.selectedGate || 1);
+
+      const filterMap = {
+        semua: `filter-all`,
+        tadbir: `filter-tadbir`,
+        kewangan: `filter-kewangan`,
+        operasi: `filter-operasi`
+      };
+      const activeFilterBtn = document.getElementById(filterMap[appState.matrixFilter] || `filter-all`);
+      filterMatrix(appState.matrixFilter || `semua`, activeFilterBtn);
+
+      renderChecklist();
+      initScrollSpy();
+
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+ </body>
+</html>
