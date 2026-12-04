@@ -2,54 +2,94 @@
 <html lang="ms">
 <head>
 <meta charset="UTF-8">
+<meta name="theme-color" content="#FAF8F3">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Zulaiha.AJ — Panduan Praktikal Kerja Pejabat</title>
 <meta name="description" content="Perkongsian panduan praktikal untuk rakan-rakan penjawat awam: AI, Google Workspace dan kerja pejabat yang lebih tersusun.">
 <meta property="og:title" content="Zulaiha.AJ — Panduan Praktikal Kerja Pejabat">
 <meta property="og:description" content="Panduan percuma untuk dikongsi. Bermula dengan penyediaan minit mesyuarat berbantukan AI.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f172a'/><text x='50%' y='56%' text-anchor='middle' font-family='Arial' font-weight='700' font-size='30' fill='%2334d399'>Z</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231E2A4A'/><text x='50%' y='56%' text-anchor='middle' font-family='Arial' font-weight='700' font-size='30' fill='%23D4A24C'>Z</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
-  tailwind.config = { theme: { extend: {
-    fontFamily: { sans: ['Inter','system-ui','sans-serif'], display: ['"Plus Jakarta Sans"','Inter','sans-serif'] },
-    colors: { navy: '#0f172a', royal: '#2563eb' }
+ tailwind.config = { theme: { extend: {
+ fontFamily: { sans: ['Inter','system-ui','sans-serif'], display: ['"Plus Jakarta Sans"','Inter','sans-serif'] },
+ colors: { navy: '#13293d', cream: '#faf7f2' }
   } } };
 </script>
 <style>
-  body { font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
-  .card { transition: transform .18s ease, box-shadow .18s ease; }
-  .card:hover { transform: translateY(-2px); box-shadow: 0 16px 32px -16px rgba(15,23,42,.28); }
-  :focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+ body { font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    :focus-visible { outline: 3px solid #D4A24C; outline-offset: 2px; }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+  /* ===== Tema C: Midnight & Gold — minimalis ===== */
+  :root { --ink:#1E2A4A; --body:#3D4762; --sub:#5A6380; --mut:#6E7590; --faint:#9AA0B4; --acc:#8A6418; --acc2:#7A5812;
+    --blush:#B8862B; --blush2:#8A6418; --line:rgba(30,42,74,.10); --line2:rgba(30,42,74,.18);
+    --soft:rgba(30,42,74,.035); --soft2:rgba(30,42,74,.06); --tint:rgba(30,42,74,.05); --tint2:rgba(30,42,74,.08); }
+  .glass-deep, .grad-btn { --ink:#FFFFFF; --body:#DCE1EE; --sub:#C3CADB; --mut:#A9B1C7; --faint:#8D96AF; --acc:#E3BC6E; --acc2:#F0D293;
+    --blush:#E3BC6E; --blush2:#E3BC6E; --line:rgba(255,255,255,.14); --line2:rgba(255,255,255,.24); --soft:rgba(255,255,255,.07); --soft2:rgba(255,255,255,.12); }
+  html { background:#FAF8F3; }
+  body { background:transparent; color:var(--body); }
+  .glass { background:#FFFFFF; }
+  .glass-nav { background:rgba(250,248,243,.82); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); }
+  .glass-deep { background:#1E2A4A; color:var(--body); }
+  .grad-btn { background:#1E2A4A; color:#fff; transition:background .2s ease; }
+  .grad-btn:hover { background:#2C3B63; }
+  .grad-bar { background:linear-gradient(90deg,#C9993F,#E3BC6E); }
+  .grad-text { color:#1E2A4A !important; letter-spacing:-.015em; }
+  .t-ink{color:var(--ink)} .t-body{color:var(--body)} .t-sub{color:var(--sub)} .t-mut{color:var(--mut)} .t-faint{color:var(--faint)}
+  .t-acc{color:var(--acc)} .t-acc2{color:var(--acc2)} .t-blush{color:var(--blush)} .t-blush2{color:var(--blush2)}
+  .t-warn{color:#6A4A0C} .t-bad{color:#9B2C3C}
+  .bd{border-color:var(--line)} .bd2{border-color:var(--line2)} .dv > * + *{border-color:var(--line)}
+  .bd-acc{border-color:#1E2A4A} .bd-acc-soft{border-color:rgba(30,42,74,.18)} .bd-blush{border-color:#D4A24C} .bd-warn{border-color:#EBD9AE} .bd-bad{border-color:#D98A95}
+  .bg-soft{background-color:var(--soft)} .bg-soft2{background-color:var(--soft2)} .bg-tint{background-color:var(--tint)} .bg-tint2{background-color:var(--tint2)}
+  .bg-warn{background-color:#FBF3E0} .bg-warn2{background-color:#F3E4C2} .bg-bad{background-color:#FBEEEF} .bg-bad2{background-color:#F6D9DC} .bg-badsolid{background-color:#D98A95}
+  .hv:hover{background-color:var(--soft2)} .hv-bd:hover{border-color:rgba(212,162,76,.6)} .fc-bd:focus{border-color:#D4A24C}
+  .ring-acc{--tw-ring-color:rgba(212,162,76,.75)} .ring-tint{--tw-ring-color:rgba(30,42,74,.14)} .ring-warn{--tw-ring-color:rgba(212,162,76,.35)}
+  .acc-chk{accent-color:#1E2A4A}
+  input, select { background-color:#FFFFFF; color:var(--ink); }
+  input::placeholder { color:#9AA0B4; }
+  select option { color:#1E2A4A; background:#fff; }
+  ::selection { background:rgba(212,162,76,.3); }
+  .shadow-sm, .shadow-lg { box-shadow:none !important; }
+  /* --- 3D: objek hero --- */
+  /* --- 3D: kad condong --- */
+  [data-tilt] { position:relative; transform-style:preserve-3d; transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease, border-color .35s ease; will-change:transform; }
+  [data-tilt]::after { content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; opacity:0; transition:opacity .3s ease;
+    background:radial-gradient(420px circle at var(--gx,50%) var(--gy,50%), rgba(212,162,76,.16), transparent 45%); }
+  [data-tilt].is-tilting { box-shadow:0 22px 40px -24px rgba(30,42,74,.35); }
+  [data-tilt].is-tilting::after { opacity:1; }
+  @media (prefers-reduced-motion: reduce) { [data-tilt] { transition:none; } }
+  #bg3d { position:fixed; inset:0; width:100vw !important; height:100vh !important; z-index:-1; pointer-events:none; }
+  body { background:transparent !important; }
+  @media print { #bg3d { display:none; } html,body { background:#fff; } }
 </style>
 </head>
-<body class="bg-slate-50 text-slate-700">
+<body class="t-body">
+
 
 <!-- ============ NAV ============ -->
-<nav class="sticky top-0 z-30 border-b border-slate-200/70 bg-white/85 backdrop-blur">
+<nav class="sticky top-0 z-30 border-b bd glass-nav backdrop-blur">
   <div class="mx-auto flex max-w-5xl items-center justify-between px-5 py-3">
-    <a href="./" class="font-display text-lg font-extrabold tracking-tight text-navy">Zulaiha<span class="text-emerald-600">.AJ</span></a>
+    <a href="./" class="font-display text-lg font-extrabold tracking-tight t-ink">Zulaiha<span class="t-blush">.AJ</span></a>
     <div class="flex items-center gap-1 text-sm font-medium">
-      <a href="#panduan" class="rounded-lg px-3 py-1.5 text-slate-600 hover:bg-slate-100">Panduan</a>
-      <a href="#tentang" class="rounded-lg px-3 py-1.5 text-slate-600 hover:bg-slate-100">Tentang</a>
+      <a href="#panduan" class="rounded-lg px-3 py-1.5 t-sub hv">Panduan</a>
+      <a href="#tentang" class="rounded-lg px-3 py-1.5 t-sub hv">Mengenai saya</a>
     </div>
   </div>
 </nav>
 
 <!-- ============ HERO ============ -->
-<header class="relative overflow-hidden bg-navy text-white">
-  <div class="pointer-events-none absolute -top-24 -right-16 h-72 w-72 rounded-full bg-emerald-500/20 blur-3xl"></div>
-  <div class="pointer-events-none absolute -bottom-32 -left-16 h-72 w-72 rounded-full bg-blue-600/20 blur-3xl"></div>
+<header class="relative overflow-hidden t-ink">
   <div class="relative mx-auto max-w-5xl px-5 py-14 sm:py-20">
-    <p id="heroKicker" class="text-xs font-semibold uppercase tracking-[.2em] text-emerald-300"></p>
-    <h1 id="heroTitle" class="mt-3 max-w-2xl font-display text-3xl font-extrabold leading-tight sm:text-5xl"></h1>
-    <p id="heroLede" class="mt-4 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg"></p>
+    <p id="heroKicker" class="text-xs font-semibold uppercase tracking-[.2em] t-blush2"></p>
+    <h1 id="heroTitle" class="mt-3 max-w-2xl font-display text-3xl font-extrabold leading-tight sm:text-5xl grad-text"></h1>
+    <p id="heroLede" class="mt-4 max-w-xl text-base leading-relaxed t-sub sm:text-lg"></p>
     <div class="mt-7 flex flex-wrap gap-3">
-      <a href="#panduan" class="rounded-xl bg-emerald-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-emerald-900/30 hover:bg-emerald-500">Lihat panduan</a>
-      <button id="shareBtn" class="rounded-xl border border-white/20 px-5 py-3 text-sm font-semibold text-white hover:bg-white/10">Kongsi dengan rakan</button>
+      <a href="#panduan" class="rounded-xl grad-btn px-5 py-3 text-sm font-semibold t-ink shadow-lg  ">Lihat panduan</a>
+      <button id="shareBtn" class="rounded-xl border bd2 px-5 py-3 text-sm font-semibold t-ink hv">Kongsi dengan rakan</button>
     </div>
   </div>
 </header>
@@ -60,74 +100,76 @@
   <section id="panduan" class="scroll-mt-20 py-12">
     <div class="mb-6 flex flex-wrap items-end justify-between gap-3">
       <div>
-        <h2 class="font-display text-2xl font-bold text-navy">Panduan</h2>
-        <p class="mt-1 text-sm text-slate-500">Semua panduan percuma — guna, ubah suai dan kongsi di tempat kerja anda.</p>
+        <h2 class="font-display text-2xl font-bold t-ink">Panduan</h2>
+        <p class="mt-1 text-sm t-mut">Semua panduan percuma — guna, ubah suai dan kongsi di tempat kerja anda.</p>
       </div>
       <!-- Carian muncul automatik bila panduan melebihi 3 -->
       <input id="searchInput" type="search" placeholder="Cari panduan…"
-        class="hidden w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm focus:border-royal focus:outline-none sm:w-64">
+ class="hidden w-full rounded-xl border bd glass px-4 py-2.5 text-sm fc-bd focus:outline-none sm:w-64">
     </div>
     <div id="pills" class="mb-5 hidden flex-wrap gap-2"></div>
     <div id="grid" class="grid gap-5 md:grid-cols-2"></div>
-    <p id="empty" class="hidden rounded-xl border border-dashed border-slate-300 bg-white p-8 text-center text-sm text-slate-500">Tiada panduan sepadan.</p>
-    <p class="mt-6 text-sm text-slate-500">Lebih banyak panduan akan dikongsi dari semasa ke semasa.</p>
+    <p id="empty" class="hidden rounded-xl border border-dashed bd2 glass p-8 text-center text-sm t-mut">Tiada panduan sepadan.</p>
+    <p class="mt-6 text-sm t-mut">Lebih banyak panduan akan dikongsi dari semasa ke semasa.</p>
   </section>
 
   <!-- ============ TENTANG ============ -->
-  <section id="tentang" class="scroll-mt-20 border-t border-slate-200 py-12">
-    <div class="grid gap-8 md:grid-cols-[auto,1fr] md:items-start">
-      <div class="flex h-20 w-20 items-center justify-center rounded-2xl bg-navy font-display text-3xl font-extrabold text-emerald-400">Z</div>
+  <section id="tentang" class="scroll-mt-20 border-t bd py-10">
+    <div class="flex max-w-2xl items-start gap-4">
+      <div class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full glass-deep font-display text-sm font-bold t-blush2" aria-hidden="true">Z</div>
       <div>
-        <h2 class="font-display text-2xl font-bold text-navy">Tentang</h2>
-        <p id="aboutText" class="mt-3 max-w-2xl leading-relaxed text-slate-600"></p>
-        <p id="contactLine" class="mt-4 hidden text-sm text-slate-600"></p>
+        <h2 class="text-xs font-semibold uppercase tracking-[.14em] t-acc">Mengenai saya</h2>
+        <p id="aboutText" class="mt-1.5 text-sm leading-relaxed t-sub"></p>
+        <p id="aboutSign" class="mt-2 font-display text-sm italic t-ink"></p>
+        <p id="contactLine" class="mt-2 hidden text-xs t-mut"></p>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="border-t border-slate-200 bg-white">
-  <div class="mx-auto max-w-5xl px-5 py-6 text-xs leading-relaxed text-slate-500">
+<footer class="border-t bd glass">
+  <div class="mx-auto max-w-5xl px-5 py-6 text-xs leading-relaxed t-mut">
     <p id="disclaimer"></p>
     <p class="mt-1">© <span id="year"></span> Zulaiha.AJ</p>
   </div>
 </footer>
 
-<div id="toast" class="pointer-events-none fixed bottom-5 left-1/2 z-50 -translate-x-1/2 rounded-lg bg-navy px-4 py-2 text-sm font-medium text-white opacity-0 shadow-lg transition-opacity"></div>
+<div id="toast" class="pointer-events-none fixed bottom-5 left-1/2 z-50 -translate-x-1/2 rounded-lg glass-deep px-4 py-2 text-sm font-medium t-ink opacity-0 shadow-lg transition-opacity"></div>
 
 <script>
 /* =====================================================================
    SUNTING DI SINI SAHAJA
    ===================================================================== */
 const SITE = {
-  heroKicker: 'Perkongsian untuk rakan penjawat awam',
-  heroTitle:  'Kerja pejabat yang lebih tersusun, satu panduan pada satu masa.',
-  heroLede:   'Nota dan panduan praktikal yang saya gunakan sendiri — tentang AI, Google Workspace dan pengurusan kerja harian. Percuma, untuk dikongsi.',
-  about:      'Saya Zulaiha, penjawat awam yang meminati sistem, data dan AI. Laman ini tempat saya mengumpul panduan yang saya bina untuk memudahkan kerja sendiri, dengan harapan ia turut membantu rakan-rakan lain.',
-  email:      '',   // cth: 'zulaiha@contoh.com' — biarkan kosong untuk sembunyikan
-  disclaimer: 'Panduan di laman ini adalah perkongsian peribadi dan bukan dokumen rasmi mana-mana kementerian atau jabatan. Sentiasa rujuk pekeliling rasmi terkini dan patuhi Arahan Keselamatan sebelum memuat naik dokumen ke platform AI.'
+ heroKicker: 'Perkongsian untuk rakan penjawat awam',
+ heroTitle:  'Kerja pejabat yang lebih tersusun, satu panduan pada satu masa.',
+ heroLede:   'Nota dan panduan praktikal yang saya gunakan sendiri — tentang AI, Google Workspace dan pengurusan kerja harian. Percuma, untuk dikongsi.',
+ about:      'Seorang pegawai perubatan kesihatan awam yang gemar menyusun sistem, data dan aliran kerja. Panduan di sini asalnya nota peribadi untuk memudahkan kerja sendiri, dan saya kongsikan dengan harapan ia turut membantu rakan-rakan.',
+  aboutSign:  '— Dr. Zulaiha AJ',
+ email:      '',   // cth: 'zulaiha@contoh.com' — biarkan kosong untuk sembunyikan
+ disclaimer: 'Panduan di laman ini adalah perkongsian peribadi dan bukan dokumen rasmi mana-mana kementerian atau jabatan. Sentiasa rujuk pekeliling rasmi terkini dan patuhi Arahan Keselamatan sebelum memuat naik dokumen ke platform AI.'
 };
 
 /* ---------------------------------------------------------------------
    SENARAI PANDUAN
    Tambah panduan baharu: salin satu blok { ... } dan ubah nilainya.
-   url boleh jadi folder dalam laman ini ('nama-folder/') atau pautan luar.
+ url boleh jadi folder dalam laman ini ('nama-folder/') atau pautan luar.
    --------------------------------------------------------------------- */
 const GUIDES = [
   {
-    title: 'Penyediaan Minit Mesyuarat Berbantukan AI',
-    summary: 'Cara menghasilkan minit mesyuarat yang tepat dan berintegriti menggunakan AI — dari rakaman audio hinggalah semakan akhir sebelum diserahkan kepada Pengerusi.',
-    category: 'AI untuk Pentadbiran',
-    url: 'minit-mesyuarat/',
-    isNew: true,
-    points: [
-      'Hierarki 3 lapisan rekod: transkrip, slaid & surat panggilan',
-      'Pengendalian rakaman panjang melebihi had saiz fail',
-      'Bank prompt sedia salin, termasuk format PKPA Bil. 2/1991',
-      'Kaedah "Audit Without Mercy" untuk klausa tindakan',
-      'Senarai semak kendiri 16 kriteria'
+ title: 'Penyediaan Minit Mesyuarat Berbantukan AI',
+ summary: 'Enam langkah menghasilkan minit mesyuarat yang tepat dan berintegriti dengan bantuan AI — dari persediaan sebelum mesyuarat hinggalah minit disahkan, diedar dan dipantau.',
+ category: 'AI untuk Pentadbiran',
+ url: 'minit-mesyuarat/',
+ isNew: true,
+ points: [
+      'Aliran kerja 6 langkah selari dengan PKPA Bil. 2/1991',
+      '3 lapisan sumber & peraturan bila sumber bercanggah',
+      '5 prompt sedia salin, termasuk prompt Audit Without Mercy',
+      'Kalkulator saiz fail rakaman',
+      'Senarai semak kendiri 15 kriteria dengan bar kemajuan'
     ],
-    readTime: '20 min'
+ readTime: '20 min'
   }
 ];
 
@@ -143,11 +185,12 @@ $('heroKicker').textContent = SITE.heroKicker;
 $('heroTitle').textContent  = SITE.heroTitle;
 $('heroLede').textContent   = SITE.heroLede;
 $('aboutText').textContent  = SITE.about;
+$('aboutSign').textContent  = SITE.aboutSign || '';
 $('disclaimer').textContent = SITE.disclaimer;
 $('year').textContent = new Date().getFullYear();
 if (SITE.email) {
   $('contactLine').classList.remove('hidden');
-  $('contactLine').innerHTML = `Ada cadangan atau pembetulan? <a class="font-semibold text-royal hover:underline" href="mailto:${esc(SITE.email)}">${esc(SITE.email)}</a>`;
+  $('contactLine').innerHTML = `Ada cadangan atau pembetulan? <a class="font-semibold t-acc hover:underline" href="mailto:${esc(SITE.email)}">${esc(SITE.email)}</a>`;
 }
 
 const cats = ['Semua', ...new Set(GUIDES.map(g => g.category))];
@@ -155,36 +198,36 @@ if (GUIDES.length > 3) $('searchInput').classList.remove('hidden');
 if (cats.length > 2) $('pills').classList.replace('hidden', 'flex');
 
 function renderPills() {
-  $('pills').innerHTML = cats.map(c => `<button data-cat="${esc(c)}" class="rounded-full px-3.5 py-1.5 text-xs font-semibold ring-1 ${state.cat === c ? 'bg-navy text-white ring-navy' : 'bg-white text-slate-600 ring-slate-200 hover:bg-slate-100'}">${esc(c)}</button>`).join('');
+  $('pills').innerHTML = cats.map(c => `<button data-cat="${esc(c)}" class="rounded-full px-3.5 py-1.5 text-xs font-semibold ring-1 ${state.cat === c ? 'glass-deep t-ink ring-tint' : 'glass t-sub ring-tint hv'}">${esc(c)}</button>`).join('');
 }
 
 function renderGrid() {
-  const q = state.q;
-  const list = GUIDES.filter(g =>
+ const q = state.q;
+ const list = GUIDES.filter(g =>
     (state.cat === 'Semua' || g.category === state.cat) &&
     (!q || [g.title, g.summary, g.category, ...(g.points || [])].join(' ').toLowerCase().includes(q)));
   $('empty').classList.toggle('hidden', list.length > 0);
-  const single = GUIDES.length === 1;
+ const single = GUIDES.length === 1;
   $('grid').className = single ? 'grid gap-5' : 'grid gap-5 md:grid-cols-2';
 
   $('grid').innerHTML = list.map(g => {
-    const ext = isExternal(g.url);
-    return `
+ const ext = isExternal(g.url);
+ return `
     <a href="${esc(g.url)}" ${ext ? 'target="_blank" rel="noopener"' : ''}
-       class="card group block rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+ class="card group block rounded-2xl border bd glass p-6 sm:p-8" data-tilt="4">
       <div class="flex flex-wrap items-center gap-2">
-        <span class="rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700 ring-1 ring-inset ring-emerald-600/20">${esc(g.category)}</span>
-        ${g.isNew ? '<span class="rounded-full bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-royal ring-1 ring-inset ring-blue-600/20">Baharu</span>' : ''}
-        ${g.readTime ? `<span class="text-xs text-slate-400">• ${esc(g.readTime)}</span>` : ''}
+        <span class="rounded-full bg-tint px-2.5 py-0.5 text-xs font-semibold t-acc2 ring-1 ring-inset ring-tint">${esc(g.category)}</span>
+        ${g.isNew ? '<span class="rounded-full bg-warn px-2.5 py-0.5 text-xs font-semibold t-warn ring-1 ring-inset ring-warn">Baharu</span>' : ''}
+        ${g.readTime ? `<span class="text-xs t-faint">• ${esc(g.readTime)}</span>` : ''}
       </div>
-      <h3 class="mt-4 font-display text-xl font-bold leading-snug text-navy sm:text-2xl">${esc(g.title)}</h3>
-      <p class="mt-2 leading-relaxed text-slate-600">${esc(g.summary)}</p>
+      <h3 class="mt-4 font-display text-xl font-bold leading-snug t-ink sm:text-2xl">${esc(g.title)}</h3>
+      <p class="mt-2 leading-relaxed t-sub">${esc(g.summary)}</p>
       ${g.points && g.points.length ? `
       <ul class="mt-5 grid gap-2 ${single ? 'sm:grid-cols-2' : ''}">
-        ${g.points.map(p => `<li class="flex gap-2 text-sm text-slate-600">
-          <svg class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12l5 5L20 7"/></svg>${esc(p)}</li>`).join('')}
+        ${g.points.map(p => `<li class="flex gap-2 text-sm t-sub">
+          <svg class="mt-0.5 h-4 w-4 shrink-0 t-acc" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12l5 5L20 7"/></svg>${esc(p)}</li>`).join('')}
       </ul>` : ''}
-      <span class="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-royal">
+      <span class="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold t-acc">
         Baca panduan
         <svg class="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
       </span>
@@ -195,19 +238,136 @@ function renderGrid() {
 function toast(m) { const t = $('toast'); t.textContent = m; t.style.opacity = '1'; clearTimeout(t._h); t._h = setTimeout(() => t.style.opacity = '0', 1800); }
 
 $('shareBtn').addEventListener('click', async () => {
-  const data = { title: document.title, url: location.href.split('#')[0] };
-  try {
-    if (navigator.share) { await navigator.share(data); return; }
-    await navigator.clipboard.writeText(data.url); toast('Pautan disalin');
+ const data = { title: document.title, url: location.href.split('#')[0] };
+ try {
+ if (navigator.share) { await navigator.share(data); return; }
+ await navigator.clipboard.writeText(data.url); toast('Pautan disalin');
   } catch (e) {
-    if (e && e.name === 'AbortError') return;
-    toast('Salin pautan dari bar alamat');
+ if (e && e.name === 'AbortError') return;
+ toast('Salin pautan dari bar alamat');
   }
 });
-$('searchInput').addEventListener('input', e => { state.q = e.target.value.trim().toLowerCase(); renderGrid(); });
-$('pills').addEventListener('click', e => { const b = e.target.closest('[data-cat]'); if (!b) return; state.cat = b.dataset.cat; renderPills(); renderGrid(); });
+$('searchInput').addEventListener('input', e => { state.q = e.target.value.trim().toLowerCase(); renderGrid(); if (window.initTilt) window.initTilt(); });
+$('pills').addEventListener('click', e => { const b = e.target.closest('[data-cat]'); if (!b) return; state.cat = b.dataset.cat; renderPills(); renderGrid(); if (window.initTilt) window.initTilt(); });
 
-renderPills(); renderGrid();
+renderPills(); renderGrid(); if (window.initTilt) window.initTilt();
+</script>
+
+<script>
+/* ======== 3D INTERAKTIF (latar beranimasi + kad condong) ======== */
+(function () {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // --- Kad condong 3D (desktop / tetikus sahaja) ---
+  window.initTilt = function () {
+    if (reduce || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    document.querySelectorAll('[data-tilt]').forEach(function (card) {
+      if (card._tilt) return; card._tilt = true;
+      const max = Number(card.dataset.tilt) || 6;
+      card.addEventListener('pointermove', function (e) {
+        const r = card.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+        card.classList.add('is-tilting');
+        card.style.transform = 'perspective(900px) rotateX(' + (-y * max).toFixed(2) + 'deg) rotateY(' + (x * max * 1.3).toFixed(2) + 'deg) translateZ(4px)';
+        card.style.setProperty('--gx', ((x + 0.5) * 100).toFixed(1) + '%');
+        card.style.setProperty('--gy', ((y + 0.5) * 100).toFixed(1) + '%');
+      });
+      card.addEventListener('pointerleave', function () { card.classList.remove('is-tilting'); card.style.transform = ''; });
+    });
+  };
+  window.initTilt();
+
+  // --- Latar 3D beranimasi: rangkaian buruj (three.js) ---
+  const s = document.createElement('script');
+  s.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+  s.onload = start;
+  document.body.appendChild(s);
+
+  function start() {
+    const THREE = window.THREE; let renderer;
+    try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }); } catch (e) { return; }
+    const cv = renderer.domElement; cv.id = 'bg3d'; cv.setAttribute('aria-hidden', 'true');
+    document.body.prepend(cv);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
+    const scene = new THREE.Scene();
+    const BG = new THREE.Color(0xFAF8F3);
+    scene.fog = new THREE.Fog(0xFAF8F3, 8, 22);
+    const cam = new THREE.PerspectiveCamera(55, 1, 0.1, 100); cam.position.set(0, 0, 12);
+
+    // Nod (bintang) dalam isipadu 3D
+    const small = window.innerWidth < 640;
+    const asp = window.innerWidth / window.innerHeight;
+    const BY = 7, BX = Math.max(4.5, BY * asp * 1.05), BZ = 5;
+    const N = Math.round(Math.min(190, Math.max(70, BX * BY * 2.1))), LINK = 2.6, MAXL = 1400;
+    const GOLD = new THREE.Color(0xC9993F), NAVY = new THREE.Color(0x1E2A4A);
+    const P = [], V = [];
+    const pPos = new Float32Array(N * 3), pCol = new Float32Array(N * 3);
+    for (let i = 0; i < N; i++) {
+      P.push(new THREE.Vector3((Math.random() - .5) * 2 * BX, (Math.random() - .5) * 2 * BY, (Math.random() - .5) * 2 * BZ));
+      V.push(new THREE.Vector3((Math.random() - .5), (Math.random() - .5), (Math.random() - .5)).multiplyScalar(0.006));
+      const c = i % 4 === 0 ? NAVY : GOLD; pCol.set([c.r, c.g, c.b], i * 3);
+    }
+    const pGeo = new THREE.BufferGeometry();
+    pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+    pGeo.setAttribute('color', new THREE.BufferAttribute(pCol, 3));
+    const dc = document.createElement('canvas'); dc.width = dc.height = 64;
+    const dx = dc.getContext('2d'); dx.fillStyle = '#fff'; dx.beginPath(); dx.arc(32, 32, 28, 0, Math.PI * 2); dx.fill();
+    const stars = new THREE.Points(pGeo, new THREE.PointsMaterial({ size: 0.16, map: new THREE.CanvasTexture(dc), alphaTest: 0.4, vertexColors: true, transparent: true }));
+
+    // Garis penghubung (pudar ikut jarak)
+    const lPos = new Float32Array(MAXL * 6), lCol = new Float32Array(MAXL * 6);
+    const lGeo = new THREE.BufferGeometry();
+    lGeo.setAttribute('position', new THREE.BufferAttribute(lPos, 3));
+    lGeo.setAttribute('color', new THREE.BufferAttribute(lCol, 3));
+    const lines = new THREE.LineSegments(lGeo, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, opacity: 0.85 }));
+
+    const world = new THREE.Group(); world.add(lines, stars); scene.add(world);
+    const tmp = new THREE.Color();
+
+    function size() { const w = window.innerWidth, h = window.innerHeight; renderer.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); }
+    size(); window.addEventListener('resize', size);
+
+    let mx = 0, my = 0, cx = 0, cy = 0;
+    window.addEventListener('pointermove', function (e) { mx = e.clientX / window.innerWidth - 0.5; my = e.clientY / window.innerHeight - 0.5; }, { passive: true });
+
+    function frame(t, still) {
+      const tt = t * 0.001;
+      for (let i = 0; i < N; i++) {
+        const p = P[i];
+        if (!still) {
+          p.add(V[i]);
+          if (Math.abs(p.x) > BX) V[i].x *= -1; if (Math.abs(p.y) > BY) V[i].y *= -1; if (Math.abs(p.z) > BZ) V[i].z *= -1;
+        }
+        pPos[i * 3] = p.x; pPos[i * 3 + 1] = p.y; pPos[i * 3 + 2] = p.z;
+      }
+      pGeo.attributes.position.needsUpdate = true;
+      let n = 0;
+      for (let i = 0; i < N && n < MAXL; i++) for (let j = i + 1; j < N && n < MAXL; j++) {
+        const d = P[i].distanceTo(P[j]);
+        if (d < LINK) {
+          const k = 1 - d / LINK;
+          tmp.copy(BG).lerp((i % 4 === 0 || j % 4 === 0) ? NAVY : GOLD, k * 0.85);
+          lPos.set([P[i].x, P[i].y, P[i].z, P[j].x, P[j].y, P[j].z], n * 6);
+          lCol.set([tmp.r, tmp.g, tmp.b, tmp.r, tmp.g, tmp.b], n * 6);
+          n++;
+        }
+      }
+      lGeo.setDrawRange(0, n * 2);
+      lGeo.attributes.position.needsUpdate = true; lGeo.attributes.color.needsUpdate = true;
+
+      cx += (mx - cx) * 0.03; cy += (my - cy) * 0.03;
+      const sc = Math.min(window.scrollY / Math.max(document.body.scrollHeight - window.innerHeight, 1), 1);
+      world.rotation.y = tt * 0.025 + cx * 0.35;
+      world.rotation.x = cy * 0.2 + sc * 0.35;
+      cam.position.y = -sc * 2;
+      renderer.render(scene, cam);
+    }
+    if (reduce) { frame(0, true); window.addEventListener('resize', function () { frame(0, true); }); return; }
+    let raf = 0;
+    function loop(t) { raf = requestAnimationFrame(loop); frame(t, false); }
+    document.addEventListener('visibilitychange', function () { cancelAnimationFrame(raf); if (!document.hidden) raf = requestAnimationFrame(loop); });
+    raf = requestAnimationFrame(loop);
+  }
+})();
 </script>
 </body>
 </html>
